@@ -7,6 +7,27 @@
   },
   "findings": [
     {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-BLEACH-17356127",
+      "package": "bleach",
+      "severity": "medium",
+      "title": "Regular Expression Denial of Service (ReDoS)",
+      "url": "",
+      "version": "6.4.0"
+    },
+    {
+      "fixedIn": [
+        "4.5.10",
+        "4.6.2"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-18233191",
+      "package": "jupyterlab",
+      "severity": "medium",
+      "title": "Incorrect Authorization",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
       "fixedIn": [
         "4.5.10",
         "4.6.2"
@@ -20,18 +41,6 @@
     },
     {
       "fixedIn": [
-        "4.5.10",
-        "4.6.2"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-18233306",
-      "package": "jupyterlab",
-      "severity": "high",
-      "title": "Improper Encoding or Escaping of Output",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [
         "4.5.11",
         "4.6.4"
       ],
@@ -39,36 +48,6 @@
       "package": "jupyterlab",
       "severity": "low",
       "title": "Time-of-check Time-of-use (TOCTOU) Race Condition",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-NBCONVERT-17707798",
-      "package": "nbconvert",
-      "severity": "medium",
-      "title": "Cross-site Scripting (XSS)",
-      "url": "",
-      "version": "7.17.2"
-    },
-    {
-      "fixedIn": [],
-      "id": "snyk:lic:pip:certifi:MPL-2.0",
-      "package": "certifi",
-      "severity": "medium",
-      "title": "MPL-2.0 license",
-      "url": "",
-      "version": "2026.11.20"
-    },
-    {
-      "fixedIn": [
-        "4.5.10",
-        "4.6.2"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-18233191",
-      "package": "jupyterlab",
-      "severity": "medium",
-      "title": "Incorrect Authorization",
       "url": "",
       "version": "4.6.0"
     },
@@ -98,6 +77,18 @@
     },
     {
       "fixedIn": [
+        "4.5.10",
+        "4.6.2"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-18233306",
+      "package": "jupyterlab",
+      "severity": "high",
+      "title": "Improper Encoding or Escaping of Output",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
         "4.5.11",
         "4.6.4"
       ],
@@ -110,15 +101,24 @@
     },
     {
       "fixedIn": [],
-      "id": "SNYK-PYTHON-BLEACH-17356127",
-      "package": "bleach",
+      "id": "SNYK-PYTHON-NBCONVERT-17707798",
+      "package": "nbconvert",
       "severity": "medium",
-      "title": "Regular Expression Denial of Service (ReDoS)",
+      "title": "Cross-site Scripting (XSS)",
       "url": "",
-      "version": "6.4.0"
+      "version": "7.17.2"
+    },
+    {
+      "fixedIn": [],
+      "id": "snyk:lic:pip:certifi:MPL-2.0",
+      "package": "certifi",
+      "severity": "medium",
+      "title": "MPL-2.0 license",
+      "url": "",
+      "version": "2026.11.20"
     }
   ],
   "package": "jupyterlab",
-  "scannedAt": "2026-11-28",
+  "scannedAt": "2026-11-29",
   "version": "4.6.0"
 }

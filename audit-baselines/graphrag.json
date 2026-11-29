@@ -8,10 +8,10 @@
   "findings": [
     {
       "fixedIn": [],
-      "id": "SNYK-PYTHON-LITELLM-17391455",
+      "id": "SNYK-PYTHON-LITELLM-17393719",
       "package": "litellm",
-      "severity": "low",
-      "title": "Incorrect Authorization",
+      "severity": "medium",
+      "title": "Insufficient Session Expiration",
       "url": "",
       "version": "1.86.2"
     },
@@ -56,39 +56,36 @@
     },
     {
       "fixedIn": [
-        "26.0.0"
+        "1.100.4",
+        "1.101.3",
+        "1.102.2",
+        "1.103.1",
+        "1.104.0rc2"
       ],
-      "id": "SNYK-PYTHON-PYARROW-21279727",
-      "package": "pyarrow",
-      "severity": "medium",
-      "title": "External Control of System or Configuration Setting",
-      "url": "",
-      "version": "22.0.0"
-    },
-    {
-      "fixedIn": [],
-      "id": "snyk:lic:pip:certifi:MPL-2.0",
-      "package": "certifi",
-      "severity": "medium",
-      "title": "MPL-2.0 license",
-      "url": "",
-      "version": "2026.11.20"
-    },
-    {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-LITELLM-17393717",
+      "id": "SNYK-PYTHON-LITELLM-20840177",
       "package": "litellm",
-      "severity": "medium",
-      "title": "Missing Authentication for Critical Function",
+      "severity": "high",
+      "title": "Insufficient Verification of Data Authenticity",
+      "url": "",
+      "version": "1.86.2"
+    },
+    {
+      "fixedIn": [
+        "1.104.0"
+      ],
+      "id": "SNYK-PYTHON-LITELLM-22989522",
+      "package": "litellm",
+      "severity": "high",
+      "title": "Incorrect Privilege Assignment",
       "url": "",
       "version": "1.86.2"
     },
     {
       "fixedIn": [],
-      "id": "SNYK-PYTHON-LITELLM-17393719",
+      "id": "SNYK-PYTHON-LITELLM-17391455",
       "package": "litellm",
-      "severity": "medium",
-      "title": "Insufficient Session Expiration",
+      "severity": "low",
+      "title": "Incorrect Authorization",
       "url": "",
       "version": "1.86.2"
     },
@@ -100,21 +97,6 @@
       "package": "litellm",
       "severity": "high",
       "title": "Incorrect Authorization",
-      "url": "",
-      "version": "1.86.2"
-    },
-    {
-      "fixedIn": [
-        "1.100.4",
-        "1.101.3",
-        "1.102.2",
-        "1.103.1",
-        "1.104.0rc2"
-      ],
-      "id": "SNYK-PYTHON-LITELLM-20840177",
-      "package": "litellm",
-      "severity": "high",
-      "title": "Insufficient Verification of Data Authenticity",
       "url": "",
       "version": "1.86.2"
     },
@@ -142,14 +124,23 @@
     },
     {
       "fixedIn": [
-        "1.104.0"
+        "26.0.0"
       ],
-      "id": "SNYK-PYTHON-LITELLM-22989522",
-      "package": "litellm",
-      "severity": "high",
-      "title": "Incorrect Privilege Assignment",
+      "id": "SNYK-PYTHON-PYARROW-21279727",
+      "package": "pyarrow",
+      "severity": "medium",
+      "title": "External Control of System or Configuration Setting",
       "url": "",
-      "version": "1.86.2"
+      "version": "22.0.0"
+    },
+    {
+      "fixedIn": [],
+      "id": "snyk:lic:pip:certifi:MPL-2.0",
+      "package": "certifi",
+      "severity": "medium",
+      "title": "MPL-2.0 license",
+      "url": "",
+      "version": "2026.11.20"
     },
     {
       "fixedIn": [],
@@ -159,9 +150,18 @@
       "title": "Insufficient Session Expiration",
       "url": "",
       "version": "1.86.2"
+    },
+    {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-LITELLM-17393717",
+      "package": "litellm",
+      "severity": "medium",
+      "title": "Missing Authentication for Critical Function",
+      "url": "",
+      "version": "1.86.2"
     }
   ],
   "package": "graphrag",
-  "scannedAt": "2026-11-28",
+  "scannedAt": "2026-11-29",
   "version": "3.1.0"
 }
