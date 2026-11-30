@@ -10,10 +10,32 @@
       "fixedIn": [
         "2.14.0"
       ],
+      "id": "SNYK-PYTHON-PYJWT-20249112",
+      "package": "pyjwt",
+      "severity": "critical",
+      "title": "Improper Verification of Cryptographic Signature",
+      "url": "",
+      "version": "2.13.0"
+    },
+    {
+      "fixedIn": [
+        "2.14.0"
+      ],
       "id": "SNYK-PYTHON-PYJWT-20245196",
       "package": "pyjwt",
       "severity": "medium",
       "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "2.13.0"
+    },
+    {
+      "fixedIn": [
+        "2.15.0"
+      ],
+      "id": "SNYK-PYTHON-PYJWT-20246066",
+      "package": "pyjwt",
+      "severity": "medium",
+      "title": "Uncaught Exception",
       "url": "",
       "version": "2.13.0"
     },
@@ -32,21 +54,10 @@
       "fixedIn": [
         "2.14.0"
       ],
-      "id": "SNYK-PYTHON-PYJWT-20248177",
+      "id": "SNYK-PYTHON-PYJWT-20250951",
       "package": "pyjwt",
       "severity": "critical",
-      "title": "Improper Verification of Cryptographic Signature",
-      "url": "",
-      "version": "2.13.0"
-    },
-    {
-      "fixedIn": [
-        "2.14.0"
-      ],
-      "id": "SNYK-PYTHON-PYJWT-20250948",
-      "package": "pyjwt",
-      "severity": "critical",
-      "title": "Improper Verification of Cryptographic Signature",
+      "title": "Open Redirect",
       "url": "",
       "version": "2.13.0"
     },
@@ -85,12 +96,12 @@
     },
     {
       "fixedIn": [
-        "2.15.0"
+        "2.14.0"
       ],
-      "id": "SNYK-PYTHON-PYJWT-20246066",
+      "id": "SNYK-PYTHON-PYJWT-20247305",
       "package": "pyjwt",
-      "severity": "medium",
-      "title": "Uncaught Exception",
+      "severity": "critical",
+      "title": "Improper Verification of Cryptographic Signature",
       "url": "",
       "version": "2.13.0"
     },
@@ -98,10 +109,10 @@
       "fixedIn": [
         "2.14.0"
       ],
-      "id": "SNYK-PYTHON-PYJWT-20246764",
+      "id": "SNYK-PYTHON-PYJWT-20248177",
       "package": "pyjwt",
-      "severity": "medium",
-      "title": "Uncontrolled Recursion",
+      "severity": "critical",
+      "title": "Improper Verification of Cryptographic Signature",
       "url": "",
       "version": "2.13.0"
     },
@@ -109,7 +120,18 @@
       "fixedIn": [
         "2.14.0"
       ],
-      "id": "SNYK-PYTHON-PYJWT-20249112",
+      "id": "SNYK-PYTHON-PYJWT-20248628",
+      "package": "pyjwt",
+      "severity": "high",
+      "title": "Improper Handling of Exceptional Conditions",
+      "url": "",
+      "version": "2.13.0"
+    },
+    {
+      "fixedIn": [
+        "2.14.0"
+      ],
+      "id": "SNYK-PYTHON-PYJWT-20250948",
       "package": "pyjwt",
       "severity": "critical",
       "title": "Improper Verification of Cryptographic Signature",
@@ -142,37 +164,15 @@
       "fixedIn": [
         "2.14.0"
       ],
-      "id": "SNYK-PYTHON-PYJWT-20248628",
+      "id": "SNYK-PYTHON-PYJWT-20246764",
       "package": "pyjwt",
-      "severity": "high",
-      "title": "Improper Handling of Exceptional Conditions",
-      "url": "",
-      "version": "2.13.0"
-    },
-    {
-      "fixedIn": [
-        "2.14.0"
-      ],
-      "id": "SNYK-PYTHON-PYJWT-20250951",
-      "package": "pyjwt",
-      "severity": "critical",
-      "title": "Open Redirect",
-      "url": "",
-      "version": "2.13.0"
-    },
-    {
-      "fixedIn": [
-        "2.14.0"
-      ],
-      "id": "SNYK-PYTHON-PYJWT-20247305",
-      "package": "pyjwt",
-      "severity": "critical",
-      "title": "Improper Verification of Cryptographic Signature",
+      "severity": "medium",
+      "title": "Uncontrolled Recursion",
       "url": "",
       "version": "2.13.0"
     }
   ],
   "package": "pyjwt",
-  "scannedAt": "2026-11-29",
+  "scannedAt": "2026-11-30",
   "version": "2.13.0"
 }
