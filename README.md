@@ -8,9 +8,9 @@ Licenses outside the approved-policy list are routed to manual review after scan
 > The canonical package index is [`packages.json`](./packages.json). This README is generated from that manifest and should not be edited by hand.
 
 ## 📊 Quick Stats
-- **Active packages:** 96
+- **Active packages:** 97
 - **Deprecated packages:** 0
-- **Most recent validation:** 2026-10-19 (`surgeo`)
+- **Most recent validation:** 2026-12-02 (`semantic-link-labs`)
 - **Target runtime:** Python 3.13.x on Windows x64
 
 ## ✅ Requirements
@@ -25,11 +25,11 @@ Licenses outside the approved-policy list are routed to manual review after scan
 
 | Package | Version | Validated |
 |---------|---------|-----------|
+| [`semantic-link-labs`](#semantic-link-labs) | `0.18.1` | 2026-12-02 |
 | [`surgeo`](#surgeo) | `1.1.2` | 2026-10-19 |
 | [`zstd`](#zstd) | `1.5.7.2` | 2026-10-07 |
 | [`humanize`](#humanize) | `4.16.0` | 2026-10-07 |
 | [`absl-py`](#absl-py) | `2.5.0` | 2026-10-07 |
-| [`numpy_financial`](#numpy_financial) | `1.1.0` | 2026-10-03 |
 
 ## 📦 Available Packages
 
@@ -1241,6 +1241,18 @@ python -m pip install -r https://raw.githubusercontent.com/bdousa/pythonFeedWind
 python -m pip install -r https://raw.githubusercontent.com/bdousa/pythonFeedWindows/main/bundles/seaborn-v0.13.2.txt
 ```
 
+#### `semantic-link-labs`
+- **Latest version:** `0.18.1`
+- **Validated:** 2026-12-02
+- **Package type:** Universal wheel (Python 3+)
+- **Download wheel:** [download](https://github.com/bdousa/pythonFeedWindows/releases/download/semantic-link-labs-v0.18.1/semantic_link_labs-0.18.1-py3-none-any.whl)
+- **Release notes:** [release](https://github.com/bdousa/pythonFeedWindows/releases/tag/semantic-link-labs-v0.18.1)
+- **Validation run:** [build #46949034972](https://github.com/bdousa/pythonFeedWindows/actions/runs/46949034972)
+- **Quick command:**
+```text
+python -m pip install -r https://raw.githubusercontent.com/bdousa/pythonFeedWindows/main/bundles/semantic-link-labs-v0.18.1.txt
+```
+
 #### `shap`
 - **Latest version:** `0.52.0`
 - **Validated:** 2026-08-05
@@ -1515,6 +1527,6 @@ To request validation of a new package:
 2. **Select Category**: Choose '3rd party library approval'
 3. **Approval Process**: Packages typically validated within 3 business days
 
-*Last updated: 2026-10-19 23:26 UTC*
+*Last updated: 2026-12-02 19:49 UTC*
 
 *Powered by Azure DevOps Security Pipeline*
