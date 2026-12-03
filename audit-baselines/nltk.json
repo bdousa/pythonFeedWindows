@@ -10,21 +10,21 @@
       "fixedIn": [
         "3.10.0"
       ],
-      "id": "SNYK-PYTHON-NLTK-19233303",
+      "id": "SNYK-PYTHON-NLTK-19256915",
       "package": "nltk",
-      "severity": "medium",
-      "title": "Server-side Request Forgery (SSRF)",
+      "severity": "critical",
+      "title": "Deserialization of Untrusted Data",
       "url": "",
       "version": "3.9.4"
     },
     {
       "fixedIn": [
-        "3.10.3"
+        "3.10.0"
       ],
-      "id": "SNYK-PYTHON-NLTK-19276673",
+      "id": "SNYK-PYTHON-NLTK-19639601",
       "package": "nltk",
-      "severity": "high",
-      "title": "Regular Expression Denial of Service (ReDoS)",
+      "severity": "medium",
+      "title": "Improper Validation of Integrity Check Value",
       "url": "",
       "version": "3.9.4"
     },
@@ -32,10 +32,10 @@
       "fixedIn": [
         "3.10.4"
       ],
-      "id": "SNYK-PYTHON-NLTK-22549717",
+      "id": "SNYK-PYTHON-NLTK-22733175",
       "package": "nltk",
-      "severity": "high",
-      "title": "Inefficient Algorithmic Complexity",
+      "severity": "medium",
+      "title": "Uncontrolled Recursion",
       "url": "",
       "version": "3.9.4"
     },
@@ -63,122 +63,12 @@
     },
     {
       "fixedIn": [
-        "3.10.0"
-      ],
-      "id": "SNYK-PYTHON-NLTK-19276674",
-      "package": "nltk",
-      "severity": "high",
-      "title": "Regular Expression Denial of Service (ReDoS)",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.4"
-      ],
-      "id": "SNYK-PYTHON-NLTK-22549636",
-      "package": "nltk",
-      "severity": "medium",
-      "title": "Inefficient Algorithmic Complexity",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.4"
-      ],
-      "id": "SNYK-PYTHON-NLTK-22733166",
-      "package": "nltk",
-      "severity": "medium",
-      "title": "Inefficient Algorithmic Complexity",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.4"
-      ],
-      "id": "SNYK-PYTHON-NLTK-22733181",
-      "package": "nltk",
-      "severity": "high",
-      "title": "Uncontrolled Search Path Element",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.4"
-      ],
-      "id": "SNYK-PYTHON-NLTK-22733147",
-      "package": "nltk",
-      "severity": "medium",
-      "title": "Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection')",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.4"
-      ],
-      "id": "SNYK-PYTHON-NLTK-22733173",
-      "package": "nltk",
-      "severity": "high",
-      "title": "Uncontrolled Search Path Element",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
         "3.10.3"
       ],
-      "id": "SNYK-PYTHON-NLTK-19256808",
-      "package": "nltk",
-      "severity": "high",
-      "title": "Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion')",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.4"
-      ],
-      "id": "SNYK-PYTHON-NLTK-22733152",
-      "package": "nltk",
-      "severity": "high",
-      "title": "Inefficient Algorithmic Complexity",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.0"
-      ],
-      "id": "SNYK-PYTHON-NLTK-19233535",
+      "id": "SNYK-PYTHON-NLTK-19256807",
       "package": "nltk",
       "severity": "medium",
-      "title": "External Control of File Name or Path",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.3"
-      ],
-      "id": "SNYK-PYTHON-NLTK-19256864",
-      "package": "nltk",
-      "severity": "high",
-      "title": "Untrusted Search Path",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.3"
-      ],
-      "id": "SNYK-PYTHON-NLTK-19313902",
-      "package": "nltk",
-      "severity": "critical",
-      "title": "Arbitrary Argument Injection",
+      "title": "Server-side Request Forgery (SSRF)",
       "url": "",
       "version": "3.9.4"
     },
@@ -197,17 +87,6 @@
       "fixedIn": [
         "3.10.3"
       ],
-      "id": "SNYK-PYTHON-NLTK-19639020",
-      "package": "nltk",
-      "severity": "high",
-      "title": "Unchecked Input for Loop Condition",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.3"
-      ],
       "id": "SNYK-PYTHON-NLTK-19639039",
       "package": "nltk",
       "severity": "high",
@@ -219,10 +98,32 @@
       "fixedIn": [
         "3.10.4"
       ],
-      "id": "SNYK-PYTHON-NLTK-22733163",
+      "id": "SNYK-PYTHON-NLTK-22733152",
       "package": "nltk",
-      "severity": "medium",
-      "title": "Uncontrolled Recursion",
+      "severity": "high",
+      "title": "Inefficient Algorithmic Complexity",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.3"
+      ],
+      "id": "SNYK-PYTHON-NLTK-19313902",
+      "package": "nltk",
+      "severity": "critical",
+      "title": "Arbitrary Argument Injection",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.3"
+      ],
+      "id": "SNYK-PYTHON-NLTK-19639019",
+      "package": "nltk",
+      "severity": "high",
+      "title": "Inefficient Algorithmic Complexity",
       "url": "",
       "version": "3.9.4"
     },
@@ -230,43 +131,10 @@
       "fixedIn": [
         "3.10.4"
       ],
-      "id": "SNYK-PYTHON-NLTK-22733191",
+      "id": "SNYK-PYTHON-NLTK-22733146",
       "package": "nltk",
       "severity": "high",
-      "title": "Uncontrolled Recursion",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.2"
-      ],
-      "id": "SNYK-PYTHON-NLTK-19233404",
-      "package": "nltk",
-      "severity": "medium",
-      "title": "Directory Traversal",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.0"
-      ],
-      "id": "SNYK-PYTHON-NLTK-19233414",
-      "package": "nltk",
-      "severity": "high",
-      "title": "Insecure Default Initialization of Resource",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.0"
-      ],
-      "id": "SNYK-PYTHON-NLTK-18507687",
-      "package": "nltk",
-      "severity": "high",
-      "title": "Regular Expression Denial of Service (ReDoS)",
+      "title": "Infinite loop",
       "url": "",
       "version": "3.9.4"
     },
@@ -274,10 +142,10 @@
       "fixedIn": [
         "3.10.4"
       ],
-      "id": "SNYK-PYTHON-NLTK-22733164",
+      "id": "SNYK-PYTHON-NLTK-22733188",
       "package": "nltk",
       "severity": "medium",
-      "title": "Symlink Attack",
+      "title": "Uncontrolled Recursion",
       "url": "",
       "version": "3.9.4"
     },
@@ -294,12 +162,12 @@
     },
     {
       "fixedIn": [
-        "3.10.0"
+        "3.10.3"
       ],
-      "id": "SNYK-PYTHON-NLTK-19639601",
+      "id": "SNYK-PYTHON-NLTK-19639020",
       "package": "nltk",
-      "severity": "medium",
-      "title": "Improper Validation of Integrity Check Value",
+      "severity": "high",
+      "title": "Unchecked Input for Loop Condition",
       "url": "",
       "version": "3.9.4"
     },
@@ -307,7 +175,106 @@
       "fixedIn": [
         "3.10.4"
       ],
-      "id": "SNYK-PYTHON-NLTK-20936872",
+      "id": "SNYK-PYTHON-NLTK-22733164",
+      "package": "nltk",
+      "severity": "medium",
+      "title": "Symlink Attack",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.3"
+      ],
+      "id": "SNYK-PYTHON-NLTK-19233400",
+      "package": "nltk",
+      "severity": "low",
+      "title": "Directory Traversal",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.3"
+      ],
+      "id": "SNYK-PYTHON-NLTK-19276670",
+      "package": "nltk",
+      "severity": "high",
+      "title": "External Control of File Name or Path",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.4"
+      ],
+      "id": "SNYK-PYTHON-NLTK-22549711",
+      "package": "nltk",
+      "severity": "medium",
+      "title": "Inefficient Algorithmic Complexity",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.4"
+      ],
+      "id": "SNYK-PYTHON-NLTK-22733176",
+      "package": "nltk",
+      "severity": "medium",
+      "title": "External Control of File Name or Path",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.4"
+      ],
+      "id": "SNYK-PYTHON-NLTK-22733191",
+      "package": "nltk",
+      "severity": "high",
+      "title": "Uncontrolled Recursion",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.3"
+      ],
+      "id": "SNYK-PYTHON-NLTK-19256864",
+      "package": "nltk",
+      "severity": "high",
+      "title": "Untrusted Search Path",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.4"
+      ],
+      "id": "SNYK-PYTHON-NLTK-22733166",
+      "package": "nltk",
+      "severity": "medium",
+      "title": "Inefficient Algorithmic Complexity",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.4"
+      ],
+      "id": "SNYK-PYTHON-NLTK-22733174",
+      "package": "nltk",
+      "severity": "high",
+      "title": "Uncontrolled Recursion",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.0"
+      ],
+      "id": "SNYK-PYTHON-NLTK-18507646",
       "package": "nltk",
       "severity": "high",
       "title": "Directory Traversal",
@@ -329,32 +296,10 @@
       "fixedIn": [
         "3.10.3"
       ],
-      "id": "SNYK-PYTHON-NLTK-19233400",
-      "package": "nltk",
-      "severity": "low",
-      "title": "Directory Traversal",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.3"
-      ],
-      "id": "SNYK-PYTHON-NLTK-19276671",
-      "package": "nltk",
-      "severity": "critical",
-      "title": "Deserialization of Untrusted Data",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.3"
-      ],
-      "id": "SNYK-PYTHON-NLTK-19639019",
+      "id": "SNYK-PYTHON-NLTK-19276673",
       "package": "nltk",
       "severity": "high",
-      "title": "Inefficient Algorithmic Complexity",
+      "title": "Regular Expression Denial of Service (ReDoS)",
       "url": "",
       "version": "3.9.4"
     },
@@ -362,7 +307,7 @@
       "fixedIn": [
         "3.10.4"
       ],
-      "id": "SNYK-PYTHON-NLTK-22549711",
+      "id": "SNYK-PYTHON-NLTK-22549636",
       "package": "nltk",
       "severity": "medium",
       "title": "Inefficient Algorithmic Complexity",
@@ -393,12 +338,12 @@
     },
     {
       "fixedIn": [
-        "3.10.3"
+        "3.10.4"
       ],
-      "id": "SNYK-PYTHON-NLTK-19639038",
+      "id": "SNYK-PYTHON-NLTK-20936872",
       "package": "nltk",
-      "severity": "medium",
-      "title": "Uncontrolled Recursion",
+      "severity": "high",
+      "title": "Directory Traversal",
       "url": "",
       "version": "3.9.4"
     },
@@ -415,12 +360,177 @@
     },
     {
       "fixedIn": [
+        "3.10.3"
+      ],
+      "id": "SNYK-PYTHON-NLTK-19639038",
+      "package": "nltk",
+      "severity": "medium",
+      "title": "Uncontrolled Recursion",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
         "3.10.4"
       ],
-      "id": "SNYK-PYTHON-NLTK-22733146",
+      "id": "SNYK-PYTHON-NLTK-22549716",
       "package": "nltk",
       "severity": "high",
-      "title": "Infinite loop",
+      "title": "Inefficient Algorithmic Complexity",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.4"
+      ],
+      "id": "SNYK-PYTHON-NLTK-22733163",
+      "package": "nltk",
+      "severity": "medium",
+      "title": "Uncontrolled Recursion",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.3"
+      ],
+      "id": "SNYK-PYTHON-NLTK-17821336",
+      "package": "nltk",
+      "severity": "high",
+      "title": "Improper Verification of Cryptographic Signature",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.0"
+      ],
+      "id": "SNYK-PYTHON-NLTK-19276674",
+      "package": "nltk",
+      "severity": "high",
+      "title": "Regular Expression Denial of Service (ReDoS)",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.0"
+      ],
+      "id": "SNYK-PYTHON-NLTK-19233414",
+      "package": "nltk",
+      "severity": "high",
+      "title": "Insecure Default Initialization of Resource",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.3"
+      ],
+      "id": "SNYK-PYTHON-NLTK-19276672",
+      "package": "nltk",
+      "severity": "high",
+      "title": "Directory Traversal",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.4"
+      ],
+      "id": "SNYK-PYTHON-NLTK-22549717",
+      "package": "nltk",
+      "severity": "high",
+      "title": "Inefficient Algorithmic Complexity",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.4"
+      ],
+      "id": "SNYK-PYTHON-NLTK-22733189",
+      "package": "nltk",
+      "severity": "medium",
+      "title": "Uncontrolled Recursion",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.0"
+      ],
+      "id": "SNYK-PYTHON-NLTK-19233535",
+      "package": "nltk",
+      "severity": "medium",
+      "title": "External Control of File Name or Path",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.0"
+      ],
+      "id": "SNYK-PYTHON-NLTK-19233538",
+      "package": "nltk",
+      "severity": "high",
+      "title": "Directory Traversal",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.3"
+      ],
+      "id": "SNYK-PYTHON-NLTK-19256808",
+      "package": "nltk",
+      "severity": "high",
+      "title": "Improper Restriction of Recursive Entity References in DTDs ('XML Entity Expansion')",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.3"
+      ],
+      "id": "SNYK-PYTHON-NLTK-19276671",
+      "package": "nltk",
+      "severity": "critical",
+      "title": "Deserialization of Untrusted Data",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.4"
+      ],
+      "id": "SNYK-PYTHON-NLTK-22549625",
+      "package": "nltk",
+      "severity": "high",
+      "title": "Inefficient Algorithmic Complexity",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.0"
+      ],
+      "id": "SNYK-PYTHON-NLTK-18507677",
+      "package": "nltk",
+      "severity": "critical",
+      "title": "Server-side Request Forgery (SSRF)",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.0"
+      ],
+      "id": "SNYK-PYTHON-NLTK-18592338",
+      "package": "nltk",
+      "severity": "medium",
+      "title": "Time-of-check Time-of-use (TOCTOU) Race Condition",
       "url": "",
       "version": "3.9.4"
     },
@@ -437,9 +547,97 @@
     },
     {
       "fixedIn": [
+        "3.10.4"
+      ],
+      "id": "SNYK-PYTHON-NLTK-22733147",
+      "package": "nltk",
+      "severity": "medium",
+      "title": "Improper Neutralization of Special Elements in Output Used by a Downstream Component ('Injection')",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.2"
+      ],
+      "id": "SNYK-PYTHON-NLTK-19233404",
+      "package": "nltk",
+      "severity": "medium",
+      "title": "Directory Traversal",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.0"
+      ],
+      "id": "SNYK-PYTHON-NLTK-19233536",
+      "package": "nltk",
+      "severity": "high",
+      "title": "Directory Traversal",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
         "3.10.3"
       ],
-      "id": "SNYK-PYTHON-NLTK-19256807",
+      "id": "SNYK-PYTHON-NLTK-19639047",
+      "package": "nltk",
+      "severity": "medium",
+      "title": "External Control of File Name or Path",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.4"
+      ],
+      "id": "SNYK-PYTHON-NLTK-22733173",
+      "package": "nltk",
+      "severity": "high",
+      "title": "Uncontrolled Search Path Element",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.4"
+      ],
+      "id": "SNYK-PYTHON-NLTK-22733177",
+      "package": "nltk",
+      "severity": "medium",
+      "title": "Symlink Attack",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.4"
+      ],
+      "id": "SNYK-PYTHON-NLTK-22733181",
+      "package": "nltk",
+      "severity": "high",
+      "title": "Uncontrolled Search Path Element",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.0"
+      ],
+      "id": "SNYK-PYTHON-NLTK-18507687",
+      "package": "nltk",
+      "severity": "high",
+      "title": "Regular Expression Denial of Service (ReDoS)",
+      "url": "",
+      "version": "3.9.4"
+    },
+    {
+      "fixedIn": [
+        "3.10.0"
+      ],
+      "id": "SNYK-PYTHON-NLTK-19233303",
       "package": "nltk",
       "severity": "medium",
       "title": "Server-side Request Forgery (SSRF)",
@@ -461,160 +659,6 @@
       "fixedIn": [
         "3.10.4"
       ],
-      "id": "SNYK-PYTHON-NLTK-22733178",
-      "package": "nltk",
-      "severity": "medium",
-      "title": "Uncontrolled Recursion",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.0"
-      ],
-      "id": "SNYK-PYTHON-NLTK-19233538",
-      "package": "nltk",
-      "severity": "high",
-      "title": "Directory Traversal",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.3"
-      ],
-      "id": "SNYK-PYTHON-NLTK-17821336",
-      "package": "nltk",
-      "severity": "high",
-      "title": "Improper Verification of Cryptographic Signature",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.0"
-      ],
-      "id": "SNYK-PYTHON-NLTK-19233536",
-      "package": "nltk",
-      "severity": "high",
-      "title": "Directory Traversal",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.0"
-      ],
-      "id": "SNYK-PYTHON-NLTK-19256915",
-      "package": "nltk",
-      "severity": "critical",
-      "title": "Deserialization of Untrusted Data",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.3"
-      ],
-      "id": "SNYK-PYTHON-NLTK-19639047",
-      "package": "nltk",
-      "severity": "medium",
-      "title": "External Control of File Name or Path",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.4"
-      ],
-      "id": "SNYK-PYTHON-NLTK-22549716",
-      "package": "nltk",
-      "severity": "high",
-      "title": "Inefficient Algorithmic Complexity",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.4"
-      ],
-      "id": "SNYK-PYTHON-NLTK-22733188",
-      "package": "nltk",
-      "severity": "medium",
-      "title": "Uncontrolled Recursion",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.0"
-      ],
-      "id": "SNYK-PYTHON-NLTK-18507646",
-      "package": "nltk",
-      "severity": "high",
-      "title": "Directory Traversal",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.4"
-      ],
-      "id": "SNYK-PYTHON-NLTK-22733189",
-      "package": "nltk",
-      "severity": "medium",
-      "title": "Uncontrolled Recursion",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.0"
-      ],
-      "id": "SNYK-PYTHON-NLTK-18592338",
-      "package": "nltk",
-      "severity": "medium",
-      "title": "Time-of-check Time-of-use (TOCTOU) Race Condition",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.4"
-      ],
-      "id": "SNYK-PYTHON-NLTK-22733174",
-      "package": "nltk",
-      "severity": "high",
-      "title": "Uncontrolled Recursion",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.3"
-      ],
-      "id": "SNYK-PYTHON-NLTK-19276670",
-      "package": "nltk",
-      "severity": "high",
-      "title": "External Control of File Name or Path",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.4"
-      ],
-      "id": "SNYK-PYTHON-NLTK-22549625",
-      "package": "nltk",
-      "severity": "high",
-      "title": "Inefficient Algorithmic Complexity",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.4"
-      ],
       "id": "SNYK-PYTHON-NLTK-22733150",
       "package": "nltk",
       "severity": "medium",
@@ -626,59 +670,15 @@
       "fixedIn": [
         "3.10.4"
       ],
-      "id": "SNYK-PYTHON-NLTK-22733175",
+      "id": "SNYK-PYTHON-NLTK-22733178",
       "package": "nltk",
       "severity": "medium",
       "title": "Uncontrolled Recursion",
       "url": "",
       "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.4"
-      ],
-      "id": "SNYK-PYTHON-NLTK-22733176",
-      "package": "nltk",
-      "severity": "medium",
-      "title": "External Control of File Name or Path",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.4"
-      ],
-      "id": "SNYK-PYTHON-NLTK-22733177",
-      "package": "nltk",
-      "severity": "medium",
-      "title": "Symlink Attack",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.3"
-      ],
-      "id": "SNYK-PYTHON-NLTK-19276672",
-      "package": "nltk",
-      "severity": "high",
-      "title": "Directory Traversal",
-      "url": "",
-      "version": "3.9.4"
-    },
-    {
-      "fixedIn": [
-        "3.10.0"
-      ],
-      "id": "SNYK-PYTHON-NLTK-18507677",
-      "package": "nltk",
-      "severity": "critical",
-      "title": "Server-side Request Forgery (SSRF)",
-      "url": "",
-      "version": "3.9.4"
     }
   ],
   "package": "nltk",
-  "scannedAt": "2026-12-02",
+  "scannedAt": "2026-12-03",
   "version": "3.9.4"
 }
