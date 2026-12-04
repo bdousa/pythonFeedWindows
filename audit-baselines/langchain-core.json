@@ -3,9 +3,18 @@
     "critical": 0,
     "high": 0,
     "low": 0,
-    "medium": 1
+    "medium": 2
   },
   "findings": [
+    {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-PYYAML-23352466",
+      "package": "pyyaml",
+      "severity": "medium",
+      "title": "Inefficient Algorithmic Complexity",
+      "url": "",
+      "version": "6.0.4"
+    },
     {
       "fixedIn": [],
       "id": "snyk:lic:pip:certifi:MPL-2.0",
@@ -17,6 +26,6 @@
     }
   ],
   "package": "langchain-core",
-  "scannedAt": "2026-12-03",
+  "scannedAt": "2026-12-04",
   "version": "1.4.8"
 }
