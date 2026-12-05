@@ -18,224 +18,6 @@
       "version": "12.3.0"
     },
     {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-PILLOW-23049969",
-      "package": "pillow",
-      "severity": "medium",
-      "title": "Integer Overflow or Wraparound",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21277782",
-      "package": "pillow",
-      "severity": "high",
-      "title": "Buffer Over-read",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21277797",
-      "package": "pillow",
-      "severity": "medium",
-      "title": "Buffer Over-read",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21431493",
-      "package": "pillow",
-      "severity": "critical",
-      "title": "Out-of-bounds Write",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21277776",
-      "package": "pillow",
-      "severity": "medium",
-      "title": "Use of Uninitialized Variable",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21430990",
-      "package": "pillow",
-      "severity": "medium",
-      "title": "Use of Uninitialized Resource",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21277727",
-      "package": "pillow",
-      "severity": "high",
-      "title": "Uncontrolled Recursion",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21277734",
-      "package": "pillow",
-      "severity": "high",
-      "title": "Use of Uninitialized Resource",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21279300",
-      "package": "pillow",
-      "severity": "critical",
-      "title": "Heap-based Buffer Overflow",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21369600",
-      "package": "pillow",
-      "severity": "medium",
-      "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21430998",
-      "package": "pillow",
-      "severity": "high",
-      "title": "Unchecked Input for Loop Condition",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21277786",
-      "package": "pillow",
-      "severity": "high",
-      "title": "Out-of-bounds Write",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21277777",
-      "package": "pillow",
-      "severity": "medium",
-      "title": "Regular Expression Denial of Service (ReDoS)",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21277793",
-      "package": "pillow",
-      "severity": "high",
-      "title": "Out-of-bounds Read",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21430991",
-      "package": "pillow",
-      "severity": "high",
-      "title": "Improper Handling of Highly Compressed Data (Data Amplification)",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21431000",
-      "package": "pillow",
-      "severity": "high",
-      "title": "Out-of-bounds Write",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21431018",
-      "package": "pillow",
-      "severity": "high",
-      "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21431022",
-      "package": "pillow",
-      "severity": "high",
-      "title": "Improper Handling of Highly Compressed Data (Data Amplification)",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21460715",
-      "package": "pillow",
-      "severity": "critical",
-      "title": "Out-of-bounds Write",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21277713",
-      "package": "pillow",
-      "severity": "high",
-      "title": "Argument Injection",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
       "fixedIn": [
         "13.0.0"
       ],
@@ -243,125 +25,6 @@
       "package": "pillow",
       "severity": "high",
       "title": "Infinite loop",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-22549577",
-      "package": "pillow",
-      "severity": "high",
-      "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [],
-      "id": "snyk:lic:pip:certifi:MPL-2.0",
-      "package": "certifi",
-      "severity": "medium",
-      "title": "MPL-2.0 license",
-      "url": "",
-      "version": "2026.11.20"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21277726",
-      "package": "pillow",
-      "severity": "high",
-      "title": "Inefficient Algorithmic Complexity",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21277778",
-      "package": "pillow",
-      "severity": "medium",
-      "title": "Inefficient Algorithmic Complexity",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21277783",
-      "package": "pillow",
-      "severity": "critical",
-      "title": "Heap-based Buffer Overflow",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21277784",
-      "package": "pillow",
-      "severity": "high",
-      "title": "Use After Free",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21277799",
-      "package": "pillow",
-      "severity": "high",
-      "title": "NULL Pointer Dereference",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21430917",
-      "package": "pillow",
-      "severity": "high",
-      "title": "Infinite loop",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21430999",
-      "package": "pillow",
-      "severity": "high",
-      "title": "Improper Handling of Highly Compressed Data (Data Amplification)",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21431005",
-      "package": "pillow",
-      "severity": "high",
-      "title": "Integer Overflow or Wraparound",
-      "url": "",
-      "version": "12.3.0"
-    },
-    {
-      "fixedIn": [
-        "13.0.0"
-      ],
-      "id": "SNYK-PYTHON-PILLOW-21277779",
-      "package": "pillow",
-      "severity": "high",
-      "title": "Memory Allocation with Excessive Size Value",
       "url": "",
       "version": "12.3.0"
     },
@@ -380,10 +43,87 @@
       "fixedIn": [
         "13.0.0"
       ],
-      "id": "SNYK-PYTHON-PILLOW-21277801",
+      "id": "SNYK-PYTHON-PILLOW-21430991",
       "package": "pillow",
-      "severity": "critical",
-      "title": "Heap-based Buffer Overflow",
+      "severity": "high",
+      "title": "Improper Handling of Highly Compressed Data (Data Amplification)",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21431018",
+      "package": "pillow",
+      "severity": "high",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21277776",
+      "package": "pillow",
+      "severity": "medium",
+      "title": "Use of Uninitialized Variable",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21277777",
+      "package": "pillow",
+      "severity": "medium",
+      "title": "Regular Expression Denial of Service (ReDoS)",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21277778",
+      "package": "pillow",
+      "severity": "medium",
+      "title": "Inefficient Algorithmic Complexity",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21277782",
+      "package": "pillow",
+      "severity": "high",
+      "title": "Buffer Over-read",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21430916",
+      "package": "pillow",
+      "severity": "high",
+      "title": "Out-of-bounds Read",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21277799",
+      "package": "pillow",
+      "severity": "high",
+      "title": "NULL Pointer Dereference",
       "url": "",
       "version": "12.3.0"
     },
@@ -413,10 +153,87 @@
       "fixedIn": [
         "13.0.0"
       ],
-      "id": "SNYK-PYTHON-PILLOW-21430916",
+      "id": "SNYK-PYTHON-PILLOW-21430999",
       "package": "pillow",
       "severity": "high",
-      "title": "Out-of-bounds Read",
+      "title": "Improper Handling of Highly Compressed Data (Data Amplification)",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-22549577",
+      "package": "pillow",
+      "severity": "high",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21277780",
+      "package": "pillow",
+      "severity": "high",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21277783",
+      "package": "pillow",
+      "severity": "critical",
+      "title": "Heap-based Buffer Overflow",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21277801",
+      "package": "pillow",
+      "severity": "critical",
+      "title": "Heap-based Buffer Overflow",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21279300",
+      "package": "pillow",
+      "severity": "critical",
+      "title": "Heap-based Buffer Overflow",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21430998",
+      "package": "pillow",
+      "severity": "high",
+      "title": "Unchecked Input for Loop Condition",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21431000",
+      "package": "pillow",
+      "severity": "high",
+      "title": "Out-of-bounds Write",
       "url": "",
       "version": "12.3.0"
     },
@@ -428,6 +245,189 @@
       "package": "pillow",
       "severity": "high",
       "title": "Out-of-bounds Write",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-PILLOW-23049969",
+      "package": "pillow",
+      "severity": "medium",
+      "title": "Integer Overflow or Wraparound",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21277713",
+      "package": "pillow",
+      "severity": "high",
+      "title": "Argument Injection",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21277793",
+      "package": "pillow",
+      "severity": "high",
+      "title": "Out-of-bounds Read",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21460715",
+      "package": "pillow",
+      "severity": "critical",
+      "title": "Out-of-bounds Write",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [],
+      "id": "snyk:lic:pip:certifi:MPL-2.0",
+      "package": "certifi",
+      "severity": "medium",
+      "title": "MPL-2.0 license",
+      "url": "",
+      "version": "2026.11.20"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21277727",
+      "package": "pillow",
+      "severity": "high",
+      "title": "Uncontrolled Recursion",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21277734",
+      "package": "pillow",
+      "severity": "high",
+      "title": "Use of Uninitialized Resource",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21369600",
+      "package": "pillow",
+      "severity": "medium",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21431005",
+      "package": "pillow",
+      "severity": "high",
+      "title": "Integer Overflow or Wraparound",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21431493",
+      "package": "pillow",
+      "severity": "critical",
+      "title": "Out-of-bounds Write",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21277726",
+      "package": "pillow",
+      "severity": "high",
+      "title": "Inefficient Algorithmic Complexity",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21277779",
+      "package": "pillow",
+      "severity": "high",
+      "title": "Memory Allocation with Excessive Size Value",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21277786",
+      "package": "pillow",
+      "severity": "high",
+      "title": "Out-of-bounds Write",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21277797",
+      "package": "pillow",
+      "severity": "medium",
+      "title": "Buffer Over-read",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21430917",
+      "package": "pillow",
+      "severity": "high",
+      "title": "Infinite loop",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21430990",
+      "package": "pillow",
+      "severity": "medium",
+      "title": "Use of Uninitialized Resource",
+      "url": "",
+      "version": "12.3.0"
+    },
+    {
+      "fixedIn": [
+        "13.0.0"
+      ],
+      "id": "SNYK-PYTHON-PILLOW-21431022",
+      "package": "pillow",
+      "severity": "high",
+      "title": "Improper Handling of Highly Compressed Data (Data Amplification)",
       "url": "",
       "version": "12.3.0"
     },
@@ -446,15 +446,15 @@
       "fixedIn": [
         "13.0.0"
       ],
-      "id": "SNYK-PYTHON-PILLOW-21277780",
+      "id": "SNYK-PYTHON-PILLOW-21277784",
       "package": "pillow",
       "severity": "high",
-      "title": "Allocation of Resources Without Limits or Throttling",
+      "title": "Use After Free",
       "url": "",
       "version": "12.3.0"
     }
   ],
   "package": "streamlit",
-  "scannedAt": "2026-12-04",
+  "scannedAt": "2026-12-05",
   "version": "1.58.0"
 }

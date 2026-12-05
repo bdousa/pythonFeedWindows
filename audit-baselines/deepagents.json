@@ -1,29 +1,11 @@
 {
   "counts": {
     "critical": 0,
-    "high": 1,
+    "high": 2,
     "low": 1,
     "medium": 3
   },
   "findings": [
-    {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-PYYAML-23352466",
-      "package": "pyyaml",
-      "severity": "medium",
-      "title": "Inefficient Algorithmic Complexity",
-      "url": "",
-      "version": "6.0.4"
-    },
-    {
-      "fixedIn": [],
-      "id": "snyk:lic:pip:certifi:MPL-2.0",
-      "package": "certifi",
-      "severity": "medium",
-      "title": "MPL-2.0 license",
-      "url": "",
-      "version": "2026.11.20"
-    },
     {
       "fixedIn": [],
       "id": "SNYK-PYTHON-HTTPX-23352778",
@@ -44,15 +26,42 @@
     },
     {
       "fixedIn": [],
+      "id": "SNYK-PYTHON-HTTPX2-23745956",
+      "package": "httpx2",
+      "severity": "high",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "2.18.0"
+    },
+    {
+      "fixedIn": [],
       "id": "SNYK-PYTHON-LANGGRAPH-17817813",
       "package": "langgraph",
       "severity": "low",
       "title": "Authorization Bypass Through User-Controlled Key",
       "url": "",
       "version": "1.2.25"
+    },
+    {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-PYYAML-23352466",
+      "package": "pyyaml",
+      "severity": "medium",
+      "title": "Inefficient Algorithmic Complexity",
+      "url": "",
+      "version": "6.0.4"
+    },
+    {
+      "fixedIn": [],
+      "id": "snyk:lic:pip:certifi:MPL-2.0",
+      "package": "certifi",
+      "severity": "medium",
+      "title": "MPL-2.0 license",
+      "url": "",
+      "version": "2026.11.20"
     }
   ],
   "package": "deepagents",
-  "scannedAt": "2026-12-04",
+  "scannedAt": "2026-12-05",
   "version": "0.6.11"
 }

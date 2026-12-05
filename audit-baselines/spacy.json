@@ -8,6 +8,15 @@
   "findings": [
     {
       "fixedIn": [],
+      "id": "snyk:lic:pip:certifi:MPL-2.0",
+      "package": "certifi",
+      "severity": "medium",
+      "title": "MPL-2.0 license",
+      "url": "",
+      "version": "2026.11.20"
+    },
+    {
+      "fixedIn": [],
       "id": "SNYK-PYTHON-HTTPX-23352778",
       "package": "httpx",
       "severity": "high",
@@ -23,18 +32,9 @@
       "title": "Allocation of Resources Without Limits or Throttling",
       "url": "",
       "version": "0.29.0"
-    },
-    {
-      "fixedIn": [],
-      "id": "snyk:lic:pip:certifi:MPL-2.0",
-      "package": "certifi",
-      "severity": "medium",
-      "title": "MPL-2.0 license",
-      "url": "",
-      "version": "2026.11.20"
     }
   ],
   "package": "spacy",
-  "scannedAt": "2026-12-04",
+  "scannedAt": "2026-12-05",
   "version": "3.8.14"
 }
