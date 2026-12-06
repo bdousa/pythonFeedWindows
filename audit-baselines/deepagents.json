@@ -8,24 +8,6 @@
   "findings": [
     {
       "fixedIn": [],
-      "id": "SNYK-PYTHON-HTTPX-23352778",
-      "package": "httpx",
-      "severity": "high",
-      "title": "Data Amplification",
-      "url": "",
-      "version": "0.29.0"
-    },
-    {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-HTTPX-23352826",
-      "package": "httpx",
-      "severity": "medium",
-      "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "0.29.0"
-    },
-    {
-      "fixedIn": [],
       "id": "SNYK-PYTHON-HTTPX2-23745956",
       "package": "httpx2",
       "severity": "high",
@@ -59,9 +41,27 @@
       "title": "MPL-2.0 license",
       "url": "",
       "version": "2026.11.20"
+    },
+    {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-HTTPX-23352778",
+      "package": "httpx",
+      "severity": "high",
+      "title": "Data Amplification",
+      "url": "",
+      "version": "0.29.0"
+    },
+    {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-HTTPX-23352826",
+      "package": "httpx",
+      "severity": "medium",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "0.29.0"
     }
   ],
   "package": "deepagents",
-  "scannedAt": "2026-12-05",
+  "scannedAt": "2026-12-06",
   "version": "0.6.11"
 }

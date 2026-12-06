@@ -8,6 +8,15 @@
   "findings": [
     {
       "fixedIn": [],
+      "id": "SNYK-PYTHON-LANGCHAINCOMMUNITY-19233333",
+      "package": "langchain-community",
+      "severity": "critical",
+      "title": "Server-side Request Forgery (SSRF)",
+      "url": "",
+      "version": "0.4.2"
+    },
+    {
+      "fixedIn": [],
       "id": "SNYK-PYTHON-PYYAML-23352466",
       "package": "pyyaml",
       "severity": "medium",
@@ -50,18 +59,9 @@
       "title": "Allocation of Resources Without Limits or Throttling",
       "url": "",
       "version": "2.18.0"
-    },
-    {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-LANGCHAINCOMMUNITY-19233333",
-      "package": "langchain-community",
-      "severity": "critical",
-      "title": "Server-side Request Forgery (SSRF)",
-      "url": "",
-      "version": "0.4.2"
     }
   ],
   "package": "langchain-community",
-  "scannedAt": "2026-12-05",
+  "scannedAt": "2026-12-06",
   "version": "0.4.2"
 }
