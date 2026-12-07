@@ -8,33 +8,6 @@
   "findings": [
     {
       "fixedIn": [],
-      "id": "SNYK-PYTHON-LANGCHAINCOMMUNITY-19233333",
-      "package": "langchain-community",
-      "severity": "critical",
-      "title": "Server-side Request Forgery (SSRF)",
-      "url": "",
-      "version": "0.4.2"
-    },
-    {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-PYYAML-23352466",
-      "package": "pyyaml",
-      "severity": "medium",
-      "title": "Inefficient Algorithmic Complexity",
-      "url": "",
-      "version": "6.0.4"
-    },
-    {
-      "fixedIn": [],
-      "id": "snyk:lic:pip:certifi:MPL-2.0",
-      "package": "certifi",
-      "severity": "medium",
-      "title": "MPL-2.0 license",
-      "url": "",
-      "version": "2026.11.20"
-    },
-    {
-      "fixedIn": [],
       "id": "SNYK-PYTHON-HTTPX-23352778",
       "package": "httpx",
       "severity": "high",
@@ -59,9 +32,36 @@
       "title": "Allocation of Resources Without Limits or Throttling",
       "url": "",
       "version": "2.18.0"
+    },
+    {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-LANGCHAINCOMMUNITY-19233333",
+      "package": "langchain-community",
+      "severity": "critical",
+      "title": "Server-side Request Forgery (SSRF)",
+      "url": "",
+      "version": "0.4.2"
+    },
+    {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-PYYAML-23352466",
+      "package": "pyyaml",
+      "severity": "medium",
+      "title": "Inefficient Algorithmic Complexity",
+      "url": "",
+      "version": "6.0.4"
+    },
+    {
+      "fixedIn": [],
+      "id": "snyk:lic:pip:certifi:MPL-2.0",
+      "package": "certifi",
+      "severity": "medium",
+      "title": "MPL-2.0 license",
+      "url": "",
+      "version": "2026.11.20"
     }
   ],
   "package": "langchain-community",
-  "scannedAt": "2026-12-06",
+  "scannedAt": "2026-12-07",
   "version": "0.4.2"
 }

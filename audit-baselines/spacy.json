@@ -3,9 +3,18 @@
     "critical": 0,
     "high": 1,
     "low": 0,
-    "medium": 2
+    "medium": 3
   },
   "findings": [
+    {
+      "fixedIn": [],
+      "id": "snyk:lic:pip:certifi:MPL-2.0",
+      "package": "certifi",
+      "severity": "medium",
+      "title": "MPL-2.0 license",
+      "url": "",
+      "version": "2026.11.20"
+    },
     {
       "fixedIn": [],
       "id": "SNYK-PYTHON-HTTPX-23352778",
@@ -26,15 +35,15 @@
     },
     {
       "fixedIn": [],
-      "id": "snyk:lic:pip:certifi:MPL-2.0",
-      "package": "certifi",
+      "id": "SNYK-PYTHON-SETUPTOOLS-23787324",
+      "package": "setuptools",
       "severity": "medium",
-      "title": "MPL-2.0 license",
+      "title": "Improper Handling of Unicode Encoding",
       "url": "",
-      "version": "2026.11.20"
+      "version": "84.2.1"
     }
   ],
   "package": "spacy",
-  "scannedAt": "2026-12-06",
+  "scannedAt": "2026-12-07",
   "version": "3.8.14"
 }

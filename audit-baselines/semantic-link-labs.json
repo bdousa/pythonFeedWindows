@@ -3,9 +3,18 @@
     "critical": 0,
     "high": 0,
     "low": 0,
-    "medium": 1
+    "medium": 2
   },
   "findings": [
+    {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-SETUPTOOLS-23787324",
+      "package": "setuptools",
+      "severity": "medium",
+      "title": "Improper Handling of Unicode Encoding",
+      "url": "",
+      "version": "84.2.1"
+    },
     {
       "fixedIn": [],
       "id": "snyk:lic:pip:certifi:MPL-2.0",
@@ -17,6 +26,6 @@
     }
   ],
   "package": "semantic-link-labs",
-  "scannedAt": "2026-12-06",
+  "scannedAt": "2026-12-07",
   "version": "0.18.1"
 }
