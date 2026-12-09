@@ -1,6 +1,6 @@
 {
   "counts": {
-    "critical": 1,
+    "critical": 2,
     "high": 0,
     "low": 0,
     "medium": 0
@@ -16,9 +16,20 @@
       "title": "Improper Certificate Validation",
       "url": "",
       "version": "0.11.20"
+    },
+    {
+      "fixedIn": [
+        "0.13.4"
+      ],
+      "id": "SNYK-PYTHON-UV-24169317",
+      "package": "uv",
+      "severity": "critical",
+      "title": "Improper Certificate Validation",
+      "url": "",
+      "version": "0.11.20"
     }
   ],
   "package": "uv",
-  "scannedAt": "2026-12-08",
+  "scannedAt": "2026-12-09",
   "version": "0.11.20"
 }
