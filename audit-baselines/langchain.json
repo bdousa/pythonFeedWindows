@@ -8,33 +8,6 @@
   "findings": [
     {
       "fixedIn": [],
-      "id": "SNYK-PYTHON-LANGGRAPH-17817813",
-      "package": "langgraph",
-      "severity": "low",
-      "title": "Authorization Bypass Through User-Controlled Key",
-      "url": "",
-      "version": "1.2.25"
-    },
-    {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-ORJSON-24169316",
-      "package": "orjson",
-      "severity": "critical",
-      "title": "Out-of-bounds Write",
-      "url": "",
-      "version": "3.13.0"
-    },
-    {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-PYYAML-23352466",
-      "package": "pyyaml",
-      "severity": "medium",
-      "title": "Inefficient Algorithmic Complexity",
-      "url": "",
-      "version": "6.0.4"
-    },
-    {
-      "fixedIn": [],
       "id": "snyk:lic:pip:certifi:MPL-2.0",
       "package": "certifi",
       "severity": "medium",
@@ -59,9 +32,36 @@
       "title": "Allocation of Resources Without Limits or Throttling",
       "url": "",
       "version": "0.29.0"
+    },
+    {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-LANGGRAPH-17817813",
+      "package": "langgraph",
+      "severity": "low",
+      "title": "Authorization Bypass Through User-Controlled Key",
+      "url": "",
+      "version": "1.2.25"
+    },
+    {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-ORJSON-24169316",
+      "package": "orjson",
+      "severity": "critical",
+      "title": "Out-of-bounds Write",
+      "url": "",
+      "version": "3.13.0"
+    },
+    {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-PYYAML-23352466",
+      "package": "pyyaml",
+      "severity": "medium",
+      "title": "Inefficient Algorithmic Complexity",
+      "url": "",
+      "version": "6.0.4"
     }
   ],
   "package": "langchain",
-  "scannedAt": "2026-12-09",
+  "scannedAt": "2026-12-10",
   "version": "1.3.10"
 }
