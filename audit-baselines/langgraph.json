@@ -1,20 +1,11 @@
 {
   "counts": {
-    "critical": 1,
+    "critical": 0,
     "high": 1,
     "low": 1,
     "medium": 4
   },
   "findings": [
-    {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-PYYAML-23352466",
-      "package": "pyyaml",
-      "severity": "medium",
-      "title": "Inefficient Algorithmic Complexity",
-      "url": "",
-      "version": "6.0.4"
-    },
     {
       "fixedIn": [],
       "id": "snyk:lic:pip:certifi:MPL-2.0",
@@ -64,15 +55,15 @@
     },
     {
       "fixedIn": [],
-      "id": "SNYK-PYTHON-ORJSON-24169316",
-      "package": "orjson",
-      "severity": "critical",
-      "title": "Out-of-bounds Write",
+      "id": "SNYK-PYTHON-PYYAML-23352466",
+      "package": "pyyaml",
+      "severity": "medium",
+      "title": "Inefficient Algorithmic Complexity",
       "url": "",
-      "version": "3.13.0"
+      "version": "6.0.4"
     }
   ],
   "package": "langgraph",
-  "scannedAt": "2026-12-10",
+  "scannedAt": "2026-12-11",
   "version": "1.2.6"
 }
