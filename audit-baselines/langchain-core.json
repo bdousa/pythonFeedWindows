@@ -8,24 +8,24 @@
   "findings": [
     {
       "fixedIn": [],
-      "id": "snyk:lic:pip:certifi:MPL-2.0",
-      "package": "certifi",
-      "severity": "medium",
-      "title": "MPL-2.0 license",
-      "url": "",
-      "version": "2026.11.20"
-    },
-    {
-      "fixedIn": [],
       "id": "SNYK-PYTHON-PYYAML-23352466",
       "package": "pyyaml",
       "severity": "medium",
       "title": "Inefficient Algorithmic Complexity",
       "url": "",
       "version": "6.0.4"
+    },
+    {
+      "fixedIn": [],
+      "id": "snyk:lic:pip:certifi:MPL-2.0",
+      "package": "certifi",
+      "severity": "medium",
+      "title": "MPL-2.0 license",
+      "url": "",
+      "version": "2026.11.20"
     }
   ],
   "package": "langchain-core",
-  "scannedAt": "2026-12-11",
+  "scannedAt": "2026-12-12",
   "version": "1.4.8"
 }
