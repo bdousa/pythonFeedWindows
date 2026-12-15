@@ -40,7 +40,7 @@
       "severity": "medium",
       "title": "Inefficient Algorithmic Complexity",
       "url": "",
-      "version": "6.0.4"
+      "version": "6.0.5"
     },
     {
       "fixedIn": [],
@@ -53,6 +53,6 @@
     }
   ],
   "package": "langchain-community",
-  "scannedAt": "2026-12-14",
+  "scannedAt": "2026-12-15",
   "version": "0.4.2"
 }
