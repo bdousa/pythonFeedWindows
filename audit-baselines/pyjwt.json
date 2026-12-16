@@ -10,18 +10,7 @@
       "fixedIn": [
         "2.14.0"
       ],
-      "id": "SNYK-PYTHON-PYJWT-20245196",
-      "package": "pyjwt",
-      "severity": "medium",
-      "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "2.13.0"
-    },
-    {
-      "fixedIn": [
-        "2.14.0"
-      ],
-      "id": "SNYK-PYTHON-PYJWT-20247305",
+      "id": "SNYK-PYTHON-PYJWT-20245619",
       "package": "pyjwt",
       "severity": "critical",
       "title": "Improper Verification of Cryptographic Signature",
@@ -32,32 +21,10 @@
       "fixedIn": [
         "2.14.0"
       ],
-      "id": "SNYK-PYTHON-PYJWT-20249112",
-      "package": "pyjwt",
-      "severity": "critical",
-      "title": "Improper Verification of Cryptographic Signature",
-      "url": "",
-      "version": "2.13.0"
-    },
-    {
-      "fixedIn": [
-        "2.14.0"
-      ],
-      "id": "SNYK-PYTHON-PYJWT-20250955",
+      "id": "SNYK-PYTHON-PYJWT-20246764",
       "package": "pyjwt",
       "severity": "medium",
-      "title": "Regular Expression Denial of Service (ReDoS)",
-      "url": "",
-      "version": "2.13.0"
-    },
-    {
-      "fixedIn": [
-        "2.15.0"
-      ],
-      "id": "SNYK-PYTHON-PYJWT-20245319",
-      "package": "pyjwt",
-      "severity": "high",
-      "title": "Improper Verification of Cryptographic Signature",
+      "title": "Uncontrolled Recursion",
       "url": "",
       "version": "2.13.0"
     },
@@ -98,10 +65,76 @@
       "fixedIn": [
         "2.14.0"
       ],
+      "id": "SNYK-PYTHON-PYJWT-20249112",
+      "package": "pyjwt",
+      "severity": "critical",
+      "title": "Improper Verification of Cryptographic Signature",
+      "url": "",
+      "version": "2.13.0"
+    },
+    {
+      "fixedIn": [
+        "2.14.0"
+      ],
       "id": "SNYK-PYTHON-PYJWT-20341561",
       "package": "pyjwt",
       "severity": "high",
       "title": "Modification of Assumed-Immutable Data (MAID)",
+      "url": "",
+      "version": "2.13.0"
+    },
+    {
+      "fixedIn": [
+        "2.15.0"
+      ],
+      "id": "SNYK-PYTHON-PYJWT-20246066",
+      "package": "pyjwt",
+      "severity": "medium",
+      "title": "Uncaught Exception",
+      "url": "",
+      "version": "2.13.0"
+    },
+    {
+      "fixedIn": [
+        "2.14.0"
+      ],
+      "id": "SNYK-PYTHON-PYJWT-20247305",
+      "package": "pyjwt",
+      "severity": "critical",
+      "title": "Improper Verification of Cryptographic Signature",
+      "url": "",
+      "version": "2.13.0"
+    },
+    {
+      "fixedIn": [
+        "2.15.0"
+      ],
+      "id": "SNYK-PYTHON-PYJWT-20245319",
+      "package": "pyjwt",
+      "severity": "high",
+      "title": "Improper Verification of Cryptographic Signature",
+      "url": "",
+      "version": "2.13.0"
+    },
+    {
+      "fixedIn": [
+        "2.14.0"
+      ],
+      "id": "SNYK-PYTHON-PYJWT-21431293",
+      "package": "pyjwt",
+      "severity": "critical",
+      "title": "Improper Verification of Cryptographic Signature",
+      "url": "",
+      "version": "2.13.0"
+    },
+    {
+      "fixedIn": [
+        "2.14.0"
+      ],
+      "id": "SNYK-PYTHON-PYJWT-20245196",
+      "package": "pyjwt",
+      "severity": "medium",
+      "title": "Allocation of Resources Without Limits or Throttling",
       "url": "",
       "version": "2.13.0"
     },
@@ -131,48 +164,15 @@
       "fixedIn": [
         "2.14.0"
       ],
-      "id": "SNYK-PYTHON-PYJWT-20245619",
-      "package": "pyjwt",
-      "severity": "critical",
-      "title": "Improper Verification of Cryptographic Signature",
-      "url": "",
-      "version": "2.13.0"
-    },
-    {
-      "fixedIn": [
-        "2.15.0"
-      ],
-      "id": "SNYK-PYTHON-PYJWT-20246066",
+      "id": "SNYK-PYTHON-PYJWT-20250955",
       "package": "pyjwt",
       "severity": "medium",
-      "title": "Uncaught Exception",
-      "url": "",
-      "version": "2.13.0"
-    },
-    {
-      "fixedIn": [
-        "2.14.0"
-      ],
-      "id": "SNYK-PYTHON-PYJWT-20246764",
-      "package": "pyjwt",
-      "severity": "medium",
-      "title": "Uncontrolled Recursion",
-      "url": "",
-      "version": "2.13.0"
-    },
-    {
-      "fixedIn": [
-        "2.14.0"
-      ],
-      "id": "SNYK-PYTHON-PYJWT-21431293",
-      "package": "pyjwt",
-      "severity": "critical",
-      "title": "Improper Verification of Cryptographic Signature",
+      "title": "Regular Expression Denial of Service (ReDoS)",
       "url": "",
       "version": "2.13.0"
     }
   ],
   "package": "pyjwt",
-  "scannedAt": "2026-12-15",
+  "scannedAt": "2026-12-16",
   "version": "2.13.0"
 }

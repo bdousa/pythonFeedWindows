@@ -7,6 +7,42 @@
   },
   "findings": [
     {
+      "fixedIn": [
+        "4.5.10",
+        "4.6.2"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-18233207",
+      "package": "jupyterlab",
+      "severity": "low",
+      "title": "Not Failing Securely ('Failing Open')",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
+        "4.5.10",
+        "4.6.2"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-18233217",
+      "package": "jupyterlab",
+      "severity": "medium",
+      "title": "Incorrect Behavior Order: Validate Before Canonicalize",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
+        "4.5.10",
+        "4.6.2"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-18233306",
+      "package": "jupyterlab",
+      "severity": "high",
+      "title": "Improper Encoding or Escaping of Output",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
       "fixedIn": [],
       "id": "SNYK-PYTHON-NBCONVERT-17707798",
       "package": "nbconvert",
@@ -32,6 +68,15 @@
       "title": "MPL-2.0 license",
       "url": "",
       "version": "2026.11.20"
+    },
+    {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-HTTPX-23352778",
+      "package": "httpx",
+      "severity": "high",
+      "title": "Data Amplification",
+      "url": "",
+      "version": "0.29.0"
     },
     {
       "fixedIn": [],
@@ -68,18 +113,6 @@
     },
     {
       "fixedIn": [
-        "4.5.10",
-        "4.6.2"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-18233306",
-      "package": "jupyterlab",
-      "severity": "high",
-      "title": "Improper Encoding or Escaping of Output",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [
         "4.5.11",
         "4.6.4"
       ],
@@ -101,42 +134,9 @@
       "title": "Time-of-check Time-of-use (TOCTOU) Race Condition",
       "url": "",
       "version": "4.6.0"
-    },
-    {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-HTTPX-23352778",
-      "package": "httpx",
-      "severity": "high",
-      "title": "Data Amplification",
-      "url": "",
-      "version": "0.29.0"
-    },
-    {
-      "fixedIn": [
-        "4.5.10",
-        "4.6.2"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-18233207",
-      "package": "jupyterlab",
-      "severity": "low",
-      "title": "Not Failing Securely ('Failing Open')",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [
-        "4.5.10",
-        "4.6.2"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-18233217",
-      "package": "jupyterlab",
-      "severity": "medium",
-      "title": "Incorrect Behavior Order: Validate Before Canonicalize",
-      "url": "",
-      "version": "4.6.0"
     }
   ],
   "package": "jupyterlab",
-  "scannedAt": "2026-12-15",
+  "scannedAt": "2026-12-16",
   "version": "4.6.0"
 }
