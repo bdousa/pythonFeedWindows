@@ -8,6 +8,30 @@
   "findings": [
     {
       "fixedIn": [
+        "4.5.11",
+        "4.6.4"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-20883327",
+      "package": "jupyterlab",
+      "severity": "low",
+      "title": "Time-of-check Time-of-use (TOCTOU) Race Condition",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
+        "4.5.10",
+        "4.6.2"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-18233191",
+      "package": "jupyterlab",
+      "severity": "medium",
+      "title": "Incorrect Authorization",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
         "4.5.10",
         "4.6.2"
       ],
@@ -20,25 +44,13 @@
     },
     {
       "fixedIn": [
-        "4.5.10",
-        "4.6.2"
+        "4.5.11",
+        "4.6.4"
       ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-18233217",
+      "id": "SNYK-PYTHON-JUPYTERLAB-20335547",
       "package": "jupyterlab",
       "severity": "medium",
-      "title": "Incorrect Behavior Order: Validate Before Canonicalize",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [
-        "4.5.10",
-        "4.6.2"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-18233306",
-      "package": "jupyterlab",
-      "severity": "high",
-      "title": "Improper Encoding or Escaping of Output",
+      "title": "Arbitrary Argument Injection",
       "url": "",
       "version": "4.6.0"
     },
@@ -92,18 +104,6 @@
         "4.5.10",
         "4.6.2"
       ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-18233191",
-      "package": "jupyterlab",
-      "severity": "medium",
-      "title": "Incorrect Authorization",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [
-        "4.5.10",
-        "4.6.2"
-      ],
       "id": "SNYK-PYTHON-JUPYTERLAB-18233202",
       "package": "jupyterlab",
       "severity": "high",
@@ -113,30 +113,30 @@
     },
     {
       "fixedIn": [
-        "4.5.11",
-        "4.6.4"
+        "4.5.10",
+        "4.6.2"
       ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-20335547",
+      "id": "SNYK-PYTHON-JUPYTERLAB-18233217",
       "package": "jupyterlab",
       "severity": "medium",
-      "title": "Arbitrary Argument Injection",
+      "title": "Incorrect Behavior Order: Validate Before Canonicalize",
       "url": "",
       "version": "4.6.0"
     },
     {
       "fixedIn": [
-        "4.5.11",
-        "4.6.4"
+        "4.5.10",
+        "4.6.2"
       ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-20883327",
+      "id": "SNYK-PYTHON-JUPYTERLAB-18233306",
       "package": "jupyterlab",
-      "severity": "low",
-      "title": "Time-of-check Time-of-use (TOCTOU) Race Condition",
+      "severity": "high",
+      "title": "Improper Encoding or Escaping of Output",
       "url": "",
       "version": "4.6.0"
     }
   ],
   "package": "jupyterlab",
-  "scannedAt": "2026-12-16",
+  "scannedAt": "2026-12-17",
   "version": "4.6.0"
 }

@@ -31,7 +31,7 @@
       "severity": "low",
       "title": "Authorization Bypass Through User-Controlled Key",
       "url": "",
-      "version": "1.3.3"
+      "version": "1.3.4"
     },
     {
       "fixedIn": [],
@@ -53,6 +53,6 @@
     }
   ],
   "package": "deepagents",
-  "scannedAt": "2026-12-16",
+  "scannedAt": "2026-12-17",
   "version": "0.6.11"
 }
