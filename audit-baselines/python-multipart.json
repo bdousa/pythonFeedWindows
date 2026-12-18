@@ -1,12 +1,46 @@
 {
   "counts": {
     "critical": 0,
-    "high": 0,
+    "high": 1,
     "low": 0,
-    "medium": 0
+    "medium": 2
   },
-  "findings": [],
+  "findings": [
+    {
+      "fixedIn": [
+        "0.0.36"
+      ],
+      "id": "SNYK-PYTHON-PYTHONMULTIPART-24526747",
+      "package": "python-multipart",
+      "severity": "high",
+      "title": "Directory Traversal",
+      "url": "",
+      "version": "0.0.32"
+    },
+    {
+      "fixedIn": [
+        "0.0.35"
+      ],
+      "id": "SNYK-PYTHON-PYTHONMULTIPART-24528409",
+      "package": "python-multipart",
+      "severity": "medium",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "0.0.32"
+    },
+    {
+      "fixedIn": [
+        "0.0.35"
+      ],
+      "id": "SNYK-PYTHON-PYTHONMULTIPART-24529041",
+      "package": "python-multipart",
+      "severity": "medium",
+      "title": "Interpretation Conflict",
+      "url": "",
+      "version": "0.0.32"
+    }
+  ],
   "package": "python-multipart",
-  "scannedAt": "2026-12-17",
+  "scannedAt": "2026-12-18",
   "version": "0.0.32"
 }

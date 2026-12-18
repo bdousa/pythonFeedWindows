@@ -7,6 +7,6 @@
   },
   "findings": [],
   "package": "pytest-asyncio",
-  "scannedAt": "2026-12-17",
+  "scannedAt": "2026-12-18",
   "version": "1.4.0"
 }
