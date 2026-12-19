@@ -8,353 +8,12 @@
   "findings": [
     {
       "fixedIn": [
-        "7.0.0"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-22733143",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "7.0.0"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-22733155",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Information Exposure",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.15.0"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-19477040",
-      "package": "pypdf",
-      "severity": "medium",
-      "title": "Inefficient Algorithmic Complexity",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.20.1"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-21427270",
-      "package": "pypdf",
-      "severity": "medium",
-      "title": "Infinite loop",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.21.2"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-21663370",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Denial of Service (DoS)",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.21.4"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-22132192",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Infinite loop",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "7.0.0"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-22733144",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Inefficient Algorithmic Complexity",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "7.1.1"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-23745898",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "7.1.1"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-23745902",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "7.2.0"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-24357045",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.19.0"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-20415629",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Inefficient Algorithmic Complexity",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.19.0"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-20415632",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.20.0"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-21427272",
-      "package": "pypdf",
-      "severity": "medium",
-      "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.14.2"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-17900050",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Infinite loop",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.18.1"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-20415634",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.21.4"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-22132193",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Infinite loop",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
         "6.21.4"
       ],
       "id": "SNYK-PYTHON-PYPDF-22132196",
       "package": "pypdf",
       "severity": "high",
       "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.21.3"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-22132197",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "7.1.1"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-23745901",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Inefficient Algorithmic Complexity",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.15.0"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-18592370",
-      "package": "pypdf",
-      "severity": "medium",
-      "title": "Excessive Iteration",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.17.0"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-20415636",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.20.1"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-21427273",
-      "package": "pypdf",
-      "severity": "medium",
-      "title": "Infinite loop",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.21.3"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-22132195",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "7.1.1"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-23745899",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "7.2.0"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-24357047",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.14.1"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-17900047",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Infinite loop",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.19.0"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-20415628",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.18.0"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-20415635",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Inefficient Algorithmic Complexity",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.18.1"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-20415639",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Inefficient Algorithmic Complexity",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.21.0"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-21427276",
-      "package": "pypdf",
-      "severity": "medium",
-      "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.21.0"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-21427278",
-      "package": "pypdf",
-      "severity": "medium",
-      "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.21.2"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-21663371",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Denial of Service (DoS)",
       "url": "",
       "version": "6.13.2"
     },
@@ -371,42 +30,9 @@
     },
     {
       "fixedIn": [
-        "6.14.0"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-17895064",
-      "package": "pypdf",
-      "severity": "medium",
-      "title": "Excessive Iteration",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.16.1"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-19499098",
-      "package": "pypdf",
-      "severity": "medium",
-      "title": "Excessive Iteration",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
-        "6.21.3"
-      ],
-      "id": "SNYK-PYTHON-PYPDF-22132191",
-      "package": "pypdf",
-      "severity": "high",
-      "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "6.13.2"
-    },
-    {
-      "fixedIn": [
         "7.1.1"
       ],
-      "id": "SNYK-PYTHON-PYPDF-23745900",
+      "id": "SNYK-PYTHON-PYPDF-23745898",
       "package": "pypdf",
       "severity": "high",
       "title": "Allocation of Resources Without Limits or Throttling",
@@ -426,12 +52,78 @@
     },
     {
       "fixedIn": [
+        "6.20.0"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-21427269",
+      "package": "pypdf",
+      "severity": "medium",
+      "title": "Infinite loop",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "6.21.0"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-21427278",
+      "package": "pypdf",
+      "severity": "medium",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "6.21.3"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-22132191",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "6.21.4"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-22132193",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Infinite loop",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "7.2.0"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-24357045",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
         "6.13.3"
       ],
       "id": "SNYK-PYTHON-PYPDF-17378777",
       "package": "pypdf",
       "severity": "high",
       "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "6.14.2"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-17900050",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Infinite loop",
       "url": "",
       "version": "6.13.2"
     },
@@ -459,6 +151,17 @@
     },
     {
       "fixedIn": [
+        "6.19.0"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-20415628",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
         "6.21.1"
       ],
       "id": "SNYK-PYTHON-PYPDF-21427275",
@@ -472,21 +175,109 @@
       "fixedIn": [
         "6.21.2"
       ],
-      "id": "SNYK-PYTHON-PYPDF-21663369",
+      "id": "SNYK-PYTHON-PYPDF-21663371",
       "package": "pypdf",
       "severity": "high",
+      "title": "Denial of Service (DoS)",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "6.21.4"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-22132192",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Infinite loop",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "6.16.1"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-19499098",
+      "package": "pypdf",
+      "severity": "medium",
       "title": "Excessive Iteration",
       "url": "",
       "version": "6.13.2"
     },
     {
       "fixedIn": [
-        "6.14.0"
+        "6.19.0"
       ],
-      "id": "SNYK-PYTHON-PYPDF-17895063",
+      "id": "SNYK-PYTHON-PYPDF-20415632",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "6.18.1"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-20415639",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Inefficient Algorithmic Complexity",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "6.20.0"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-21427272",
       "package": "pypdf",
       "severity": "medium",
-      "title": "Memory Allocation with Excessive Size Value",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "7.0.0"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-22733143",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "7.1.1"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-23745900",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "7.1.1"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-23745902",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "6.15.0"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-18592370",
+      "package": "pypdf",
+      "severity": "medium",
+      "title": "Excessive Iteration",
       "url": "",
       "version": "6.13.2"
     },
@@ -514,9 +305,20 @@
     },
     {
       "fixedIn": [
-        "6.20.0"
+        "6.18.0"
       ],
-      "id": "SNYK-PYTHON-PYPDF-21427269",
+      "id": "SNYK-PYTHON-PYPDF-20415635",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Inefficient Algorithmic Complexity",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "6.20.1"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-21427273",
       "package": "pypdf",
       "severity": "medium",
       "title": "Infinite loop",
@@ -536,6 +338,105 @@
     },
     {
       "fixedIn": [
+        "6.14.0"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-17895063",
+      "package": "pypdf",
+      "severity": "medium",
+      "title": "Memory Allocation with Excessive Size Value",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "6.14.1"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-17900047",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Infinite loop",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "6.18.1"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-20415634",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "6.20.1"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-21427270",
+      "package": "pypdf",
+      "severity": "medium",
+      "title": "Infinite loop",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "6.21.2"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-21663370",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Denial of Service (DoS)",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "6.21.3"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-22132195",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "7.0.0"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-22733144",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Inefficient Algorithmic Complexity",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "7.1.1"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-23745899",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "6.19.0"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-20415629",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Inefficient Algorithmic Complexity",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
         "6.21.3"
       ],
       "id": "SNYK-PYTHON-PYPDF-22132194",
@@ -544,9 +445,108 @@
       "title": "Asymmetric Resource Consumption (Amplification)",
       "url": "",
       "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "6.21.3"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-22132197",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "7.0.0"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-22733155",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Information Exposure",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "7.2.0"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-24357047",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "6.14.0"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-17895064",
+      "package": "pypdf",
+      "severity": "medium",
+      "title": "Excessive Iteration",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "6.17.0"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-20415636",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "6.21.0"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-21427276",
+      "package": "pypdf",
+      "severity": "medium",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "7.1.1"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-23745901",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Inefficient Algorithmic Complexity",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "6.15.0"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-19477040",
+      "package": "pypdf",
+      "severity": "medium",
+      "title": "Inefficient Algorithmic Complexity",
+      "url": "",
+      "version": "6.13.2"
+    },
+    {
+      "fixedIn": [
+        "6.21.2"
+      ],
+      "id": "SNYK-PYTHON-PYPDF-21663369",
+      "package": "pypdf",
+      "severity": "high",
+      "title": "Excessive Iteration",
+      "url": "",
+      "version": "6.13.2"
     }
   ],
   "package": "pypdf",
-  "scannedAt": "2026-12-18",
+  "scannedAt": "2026-12-19",
   "version": "6.13.2"
 }

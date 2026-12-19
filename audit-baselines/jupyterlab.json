@@ -7,27 +7,6 @@
   },
   "findings": [
     {
-      "fixedIn": [
-        "4.5.11",
-        "4.6.4"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-20883327",
-      "package": "jupyterlab",
-      "severity": "low",
-      "title": "Time-of-check Time-of-use (TOCTOU) Race Condition",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [],
-      "id": "snyk:lic:pip:certifi:MPL-2.0",
-      "package": "certifi",
-      "severity": "medium",
-      "title": "MPL-2.0 license",
-      "url": "",
-      "version": "2026.11.20"
-    },
-    {
       "fixedIn": [],
       "id": "SNYK-PYTHON-HTTPX-23352778",
       "package": "httpx",
@@ -83,6 +62,18 @@
     },
     {
       "fixedIn": [
+        "4.5.10",
+        "4.6.2"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-18233306",
+      "package": "jupyterlab",
+      "severity": "high",
+      "title": "Improper Encoding or Escaping of Output",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
         "4.5.11",
         "4.6.4"
       ],
@@ -90,6 +81,30 @@
       "package": "jupyterlab",
       "severity": "medium",
       "title": "Arbitrary Argument Injection",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
+        "4.5.11",
+        "4.6.4"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-20883327",
+      "package": "jupyterlab",
+      "severity": "low",
+      "title": "Time-of-check Time-of-use (TOCTOU) Race Condition",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
+        "4.5.10",
+        "4.6.2"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-18233207",
+      "package": "jupyterlab",
+      "severity": "low",
+      "title": "Not Failing Securely ('Failing Open')",
       "url": "",
       "version": "4.6.0"
     },
@@ -112,31 +127,16 @@
       "version": "6.0.5"
     },
     {
-      "fixedIn": [
-        "4.5.10",
-        "4.6.2"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-18233207",
-      "package": "jupyterlab",
-      "severity": "low",
-      "title": "Not Failing Securely ('Failing Open')",
+      "fixedIn": [],
+      "id": "snyk:lic:pip:certifi:MPL-2.0",
+      "package": "certifi",
+      "severity": "medium",
+      "title": "MPL-2.0 license",
       "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [
-        "4.5.10",
-        "4.6.2"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-18233306",
-      "package": "jupyterlab",
-      "severity": "high",
-      "title": "Improper Encoding or Escaping of Output",
-      "url": "",
-      "version": "4.6.0"
+      "version": "2026.11.20"
     }
   ],
   "package": "jupyterlab",
-  "scannedAt": "2026-12-18",
+  "scannedAt": "2026-12-19",
   "version": "4.6.0"
 }
