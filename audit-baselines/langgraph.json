@@ -7,6 +7,26 @@
   },
   "findings": [
     {
+      "fixedIn": [
+        "1.2.14"
+      ],
+      "id": "SNYK-PYTHON-LANGGRAPH-21816463",
+      "package": "langgraph",
+      "severity": "medium",
+      "title": "Directory Traversal",
+      "url": "",
+      "version": "1.2.6"
+    },
+    {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-PYYAML-23352466",
+      "package": "pyyaml",
+      "severity": "medium",
+      "title": "Inefficient Algorithmic Complexity",
+      "url": "",
+      "version": "6.0.5"
+    },
+    {
       "fixedIn": [],
       "id": "snyk:lic:pip:certifi:MPL-2.0",
       "package": "certifi",
@@ -41,29 +61,9 @@
       "title": "Authorization Bypass Through User-Controlled Key",
       "url": "",
       "version": "1.2.6"
-    },
-    {
-      "fixedIn": [
-        "1.2.14"
-      ],
-      "id": "SNYK-PYTHON-LANGGRAPH-21816463",
-      "package": "langgraph",
-      "severity": "medium",
-      "title": "Directory Traversal",
-      "url": "",
-      "version": "1.2.6"
-    },
-    {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-PYYAML-23352466",
-      "package": "pyyaml",
-      "severity": "medium",
-      "title": "Inefficient Algorithmic Complexity",
-      "url": "",
-      "version": "6.0.5"
     }
   ],
   "package": "langgraph",
-  "scannedAt": "2026-12-19",
+  "scannedAt": "2026-12-20",
   "version": "1.2.6"
 }
