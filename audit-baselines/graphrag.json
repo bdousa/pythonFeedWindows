@@ -8,75 +8,12 @@
   "findings": [
     {
       "fixedIn": [],
-      "id": "SNYK-PYTHON-HTTPX-23352826",
-      "package": "httpx",
-      "severity": "medium",
-      "title": "Allocation of Resources Without Limits or Throttling",
-      "url": "",
-      "version": "0.29.0"
-    },
-    {
-      "fixedIn": [
-        "1.88.0rc1"
-      ],
-      "id": "SNYK-PYTHON-LITELLM-17393720",
-      "package": "litellm",
-      "severity": "medium",
-      "title": "Incorrect Privilege Assignment",
-      "url": "",
-      "version": "1.86.2"
-    },
-    {
-      "fixedIn": [
-        "1.106.12",
-        "1.108.13",
-        "1.109.3",
-        "1.110.2"
-      ],
-      "id": "SNYK-PYTHON-LITELLM-24026212",
-      "package": "litellm",
-      "severity": "medium",
-      "title": "Authorization Bypass Through User-Controlled Key",
-      "url": "",
-      "version": "1.86.2"
-    },
-    {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-PDFMINERSIX-24633351",
+      "id": "SNYK-PYTHON-PDFMINERSIX-24633350",
       "package": "pdfminer.six",
       "severity": "medium",
-      "title": "Inefficient Algorithmic Complexity",
+      "title": "Regular Expression Denial of Service (ReDoS)",
       "url": "",
       "version": "20260107"
-    },
-    {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-LITELLM-17391451",
-      "package": "litellm",
-      "severity": "high",
-      "title": "Insufficient Session Expiration",
-      "url": "",
-      "version": "1.86.2"
-    },
-    {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-LITELLM-17393719",
-      "package": "litellm",
-      "severity": "medium",
-      "title": "Insufficient Session Expiration",
-      "url": "",
-      "version": "1.86.2"
-    },
-    {
-      "fixedIn": [
-        "1.101.0rc1"
-      ],
-      "id": "SNYK-PYTHON-LITELLM-20158379",
-      "package": "litellm",
-      "severity": "high",
-      "title": "Incorrect Authorization",
-      "url": "",
-      "version": "1.86.2"
     },
     {
       "fixedIn": [],
@@ -84,21 +21,6 @@
       "package": "litellm",
       "severity": "high",
       "title": "Weak Authentication",
-      "url": "",
-      "version": "1.86.2"
-    },
-    {
-      "fixedIn": [
-        "1.100.4",
-        "1.101.3",
-        "1.102.2",
-        "1.103.1",
-        "1.104.0rc2"
-      ],
-      "id": "SNYK-PYTHON-LITELLM-20840177",
-      "package": "litellm",
-      "severity": "high",
-      "title": "Insufficient Verification of Data Authenticity",
       "url": "",
       "version": "1.86.2"
     },
@@ -114,11 +36,17 @@
       "version": "1.86.2"
     },
     {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-LITELLM-17391455",
+      "fixedIn": [
+        "1.103.10",
+        "1.104.8",
+        "1.105.6",
+        "1.106.5",
+        "1.108.0"
+      ],
+      "id": "SNYK-PYTHON-LITELLM-24022407",
       "package": "litellm",
-      "severity": "low",
-      "title": "Incorrect Authorization",
+      "severity": "critical",
+      "title": "Missing Authentication for Critical Function",
       "url": "",
       "version": "1.86.2"
     },
@@ -137,39 +65,95 @@
     },
     {
       "fixedIn": [
-        "1.104.0"
+        "1.106.12",
+        "1.108.13",
+        "1.109.3",
+        "1.110.2"
       ],
-      "id": "SNYK-PYTHON-LITELLM-24172296",
+      "id": "SNYK-PYTHON-LITELLM-24026212",
       "package": "litellm",
       "severity": "medium",
-      "title": "Credential Exposure",
+      "title": "Authorization Bypass Through User-Controlled Key",
+      "url": "",
+      "version": "1.86.2"
+    },
+    {
+      "fixedIn": [
+        "1.108.0"
+      ],
+      "id": "SNYK-PYTHON-LITELLM-24172297",
+      "package": "litellm",
+      "severity": "medium",
+      "title": "Incorrect Authorization",
       "url": "",
       "version": "1.86.2"
     },
     {
       "fixedIn": [],
-      "id": "SNYK-PYTHON-PDFMINERSIX-24223826",
-      "package": "pdfminer.six",
+      "id": "SNYK-PYTHON-SETUPTOOLS-23787324",
+      "package": "setuptools",
       "severity": "medium",
-      "title": "Directory Traversal",
+      "title": "Improper Handling of Unicode Encoding",
       "url": "",
-      "version": "20260107"
+      "version": "84.2.1"
     },
     {
       "fixedIn": [],
-      "id": "SNYK-PYTHON-HTTPX-23352778",
-      "package": "httpx",
-      "severity": "high",
-      "title": "Data Amplification",
-      "url": "",
-      "version": "0.29.0"
-    },
-    {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-LITELLM-17393717",
+      "id": "SNYK-PYTHON-LITELLM-17393719",
       "package": "litellm",
       "severity": "medium",
-      "title": "Missing Authentication for Critical Function",
+      "title": "Insufficient Session Expiration",
+      "url": "",
+      "version": "1.86.2"
+    },
+    {
+      "fixedIn": [
+        "1.88.0rc1"
+      ],
+      "id": "SNYK-PYTHON-LITELLM-17393720",
+      "package": "litellm",
+      "severity": "medium",
+      "title": "Incorrect Privilege Assignment",
+      "url": "",
+      "version": "1.86.2"
+    },
+    {
+      "fixedIn": [
+        "1.101.0rc1"
+      ],
+      "id": "SNYK-PYTHON-LITELLM-20158379",
+      "package": "litellm",
+      "severity": "high",
+      "title": "Incorrect Authorization",
+      "url": "",
+      "version": "1.86.2"
+    },
+    {
+      "fixedIn": [
+        "1.103.0"
+      ],
+      "id": "SNYK-PYTHON-LITELLM-24171113",
+      "package": "litellm",
+      "severity": "high",
+      "title": "Exposure of Data Element to Wrong Session",
+      "url": "",
+      "version": "1.86.2"
+    },
+    {
+      "fixedIn": [],
+      "id": "snyk:lic:pip:certifi:MPL-2.0",
+      "package": "certifi",
+      "severity": "medium",
+      "title": "MPL-2.0 license",
+      "url": "",
+      "version": "2026.11.20"
+    },
+    {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-LITELLM-17391451",
+      "package": "litellm",
+      "severity": "high",
+      "title": "Insufficient Session Expiration",
       "url": "",
       "version": "1.86.2"
     },
@@ -192,26 +176,6 @@
     },
     {
       "fixedIn": [
-        "1.104.0"
-      ],
-      "id": "SNYK-PYTHON-LITELLM-22989522",
-      "package": "litellm",
-      "severity": "high",
-      "title": "Incorrect Privilege Assignment",
-      "url": "",
-      "version": "1.86.2"
-    },
-    {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-PDFMINERSIX-24223825",
-      "package": "pdfminer.six",
-      "severity": "high",
-      "title": "Infinite loop",
-      "url": "",
-      "version": "20260107"
-    },
-    {
-      "fixedIn": [
         "1.89.0"
       ],
       "id": "SNYK-PYTHON-LITELLM-24172292",
@@ -220,6 +184,35 @@
       "title": "Information Exposure",
       "url": "",
       "version": "1.86.2"
+    },
+    {
+      "fixedIn": [
+        "1.104.0"
+      ],
+      "id": "SNYK-PYTHON-LITELLM-24172296",
+      "package": "litellm",
+      "severity": "medium",
+      "title": "Credential Exposure",
+      "url": "",
+      "version": "1.86.2"
+    },
+    {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-PDFMINERSIX-24633351",
+      "package": "pdfminer.six",
+      "severity": "medium",
+      "title": "Inefficient Algorithmic Complexity",
+      "url": "",
+      "version": "20260107"
+    },
+    {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-PILLOW-23049969",
+      "package": "pillow",
+      "severity": "medium",
+      "title": "Integer Overflow or Wraparound",
+      "url": "",
+      "version": "13.0.0"
     },
     {
       "fixedIn": [
@@ -235,26 +228,31 @@
       "version": "1.86.2"
     },
     {
-      "fixedIn": [
-        "1.108.0"
-      ],
-      "id": "SNYK-PYTHON-LITELLM-24172295",
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-LITELLM-17391455",
       "package": "litellm",
-      "severity": "medium",
-      "title": "Missing Authorization",
+      "severity": "low",
+      "title": "Incorrect Authorization",
       "url": "",
       "version": "1.86.2"
     },
     {
-      "fixedIn": [
-        "1.108.0"
-      ],
-      "id": "SNYK-PYTHON-LITELLM-24172297",
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-LITELLM-17393717",
       "package": "litellm",
       "severity": "medium",
-      "title": "Incorrect Authorization",
+      "title": "Missing Authentication for Critical Function",
       "url": "",
       "version": "1.86.2"
+    },
+    {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-HTTPX-23352778",
+      "package": "httpx",
+      "severity": "high",
+      "title": "Data Amplification",
+      "url": "",
+      "version": "0.29.0"
     },
     {
       "fixedIn": [
@@ -276,37 +274,57 @@
       "version": "1.86.2"
     },
     {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-PDFMINERSIX-24223825",
+      "package": "pdfminer.six",
+      "severity": "high",
+      "title": "Infinite loop",
+      "url": "",
+      "version": "20260107"
+    },
+    {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-PDFMINERSIX-24223826",
+      "package": "pdfminer.six",
+      "severity": "medium",
+      "title": "Directory Traversal",
+      "url": "",
+      "version": "20260107"
+    },
+    {
       "fixedIn": [
-        "1.103.10",
-        "1.104.8",
-        "1.105.6",
-        "1.106.5",
-        "1.108.0"
+        "26.0.0"
       ],
-      "id": "SNYK-PYTHON-LITELLM-24022407",
+      "id": "SNYK-PYTHON-PYARROW-21279727",
+      "package": "pyarrow",
+      "severity": "medium",
+      "title": "External Control of System or Configuration Setting",
+      "url": "",
+      "version": "22.0.0"
+    },
+    {
+      "fixedIn": [
+        "1.100.4",
+        "1.101.3",
+        "1.102.2",
+        "1.103.1",
+        "1.104.0rc2"
+      ],
+      "id": "SNYK-PYTHON-LITELLM-20840177",
       "package": "litellm",
-      "severity": "critical",
-      "title": "Missing Authentication for Critical Function",
+      "severity": "high",
+      "title": "Insufficient Verification of Data Authenticity",
       "url": "",
       "version": "1.86.2"
     },
     {
-      "fixedIn": [],
-      "id": "snyk:lic:pip:certifi:MPL-2.0",
-      "package": "certifi",
-      "severity": "medium",
-      "title": "MPL-2.0 license",
-      "url": "",
-      "version": "2026.11.20"
-    },
-    {
       "fixedIn": [
-        "1.103.0"
+        "1.104.0"
       ],
-      "id": "SNYK-PYTHON-LITELLM-24171113",
+      "id": "SNYK-PYTHON-LITELLM-22989522",
       "package": "litellm",
       "severity": "high",
-      "title": "Exposure of Data Element to Wrong Session",
+      "title": "Incorrect Privilege Assignment",
       "url": "",
       "version": "1.86.2"
     },
@@ -322,13 +340,24 @@
       "version": "1.86.2"
     },
     {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-PDFMINERSIX-24633350",
-      "package": "pdfminer.six",
+      "fixedIn": [
+        "1.108.0"
+      ],
+      "id": "SNYK-PYTHON-LITELLM-24172295",
+      "package": "litellm",
       "severity": "medium",
-      "title": "Regular Expression Denial of Service (ReDoS)",
+      "title": "Missing Authorization",
       "url": "",
-      "version": "20260107"
+      "version": "1.86.2"
+    },
+    {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-HTTPX-23352826",
+      "package": "httpx",
+      "severity": "medium",
+      "title": "Allocation of Resources Without Limits or Throttling",
+      "url": "",
+      "version": "0.29.0"
     },
     {
       "fixedIn": [],
@@ -338,38 +367,9 @@
       "title": "Inefficient Algorithmic Complexity",
       "url": "",
       "version": "6.0.5"
-    },
-    {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-PILLOW-23049969",
-      "package": "pillow",
-      "severity": "medium",
-      "title": "Integer Overflow or Wraparound",
-      "url": "",
-      "version": "13.0.0"
-    },
-    {
-      "fixedIn": [
-        "26.0.0"
-      ],
-      "id": "SNYK-PYTHON-PYARROW-21279727",
-      "package": "pyarrow",
-      "severity": "medium",
-      "title": "External Control of System or Configuration Setting",
-      "url": "",
-      "version": "22.0.0"
-    },
-    {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-SETUPTOOLS-23787324",
-      "package": "setuptools",
-      "severity": "medium",
-      "title": "Improper Handling of Unicode Encoding",
-      "url": "",
-      "version": "84.2.1"
     }
   ],
   "package": "graphrag",
-  "scannedAt": "2026-12-21",
+  "scannedAt": "2026-12-22",
   "version": "3.1.0"
 }
