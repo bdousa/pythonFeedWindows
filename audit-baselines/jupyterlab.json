@@ -8,60 +8,25 @@
   "findings": [
     {
       "fixedIn": [
-        "4.6.7",
-        "4.7.0rc0"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-24632939",
-      "package": "jupyterlab",
-      "severity": "high",
-      "title": "Cross-site Scripting (XSS)",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [
-        "4.6.7"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-24632946",
-      "package": "jupyterlab",
-      "severity": "medium",
-      "title": "Product UI does not Warn User of Unsafe Actions",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [
-        "4.6.7",
-        "4.7.0rc0"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-24632955",
-      "package": "jupyterlab",
-      "severity": "high",
-      "title": "Product UI does not Warn User of Unsafe Actions",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [
-        "4.6.7",
-        "4.7.0b3"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-24636247",
-      "package": "jupyterlab",
-      "severity": "high",
-      "title": "Cross-site Scripting (XSS)",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [
         "4.5.10",
         "4.6.2"
       ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-18233191",
+      "id": "SNYK-PYTHON-JUPYTERLAB-18233306",
+      "package": "jupyterlab",
+      "severity": "high",
+      "title": "Improper Encoding or Escaping of Output",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
+        "4.5.11",
+        "4.6.4"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-20335547",
       "package": "jupyterlab",
       "severity": "medium",
-      "title": "Incorrect Authorization",
+      "title": "Arbitrary Argument Injection",
       "url": "",
       "version": "4.6.0"
     },
@@ -82,10 +47,10 @@
         "4.6.7",
         "4.7.0rc0"
       ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-24632942",
+      "id": "SNYK-PYTHON-JUPYTERLAB-24632939",
       "package": "jupyterlab",
       "severity": "high",
-      "title": "Product UI does not Warn User of Unsafe Actions",
+      "title": "Cross-site Scripting (XSS)",
       "url": "",
       "version": "4.6.0"
     },
@@ -100,15 +65,6 @@
       "title": "Incorrect Regular Expression",
       "url": "",
       "version": "4.6.0"
-    },
-    {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-HTTPX-23352778",
-      "package": "httpx",
-      "severity": "high",
-      "title": "Data Amplification",
-      "url": "",
-      "version": "0.29.0"
     },
     {
       "fixedIn": [
@@ -139,10 +95,34 @@
         "4.6.7",
         "4.7.0rc0"
       ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-24632950",
+      "id": "SNYK-PYTHON-JUPYTERLAB-24632942",
       "package": "jupyterlab",
       "severity": "high",
-      "title": "Relative Path Traversal",
+      "title": "Product UI does not Warn User of Unsafe Actions",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
+        "4.6.7",
+        "4.7.0rc0"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-24632955",
+      "package": "jupyterlab",
+      "severity": "high",
+      "title": "Product UI does not Warn User of Unsafe Actions",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
+        "4.6.7",
+        "4.7.0rc0"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-24632958",
+      "package": "jupyterlab",
+      "severity": "high",
+      "title": "Cross-site Scripting (XSS)",
       "url": "",
       "version": "4.6.0"
     },
@@ -155,6 +135,66 @@
       "package": "jupyterlab",
       "severity": "medium",
       "title": "Permissive List of Allowed Inputs",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
+        "4.6.7",
+        "4.7.0rc0"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-24632962",
+      "package": "jupyterlab",
+      "severity": "medium",
+      "title": "Regular Expression Denial of Service (ReDoS)",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
+        "4.6.7",
+        "4.7.0b3"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-24636247",
+      "package": "jupyterlab",
+      "severity": "high",
+      "title": "Cross-site Scripting (XSS)",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
+        "4.6.7",
+        "4.7.0rc0"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-24632944",
+      "package": "jupyterlab",
+      "severity": "high",
+      "title": "Reliance on Untrusted Inputs in a Security Decision",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
+        "4.6.7",
+        "4.7.0rc0"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-24632920",
+      "package": "jupyterlab",
+      "severity": "high",
+      "title": "Use of Incorrectly-Resolved Name or Reference",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
+        "4.6.7",
+        "4.7.0rc0"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-24632952",
+      "package": "jupyterlab",
+      "severity": "high",
+      "title": "Cross-site Scripting (XSS)",
       "url": "",
       "version": "4.6.0"
     },
@@ -196,70 +236,33 @@
         "4.5.10",
         "4.6.2"
       ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-18233217",
+      "id": "SNYK-PYTHON-JUPYTERLAB-18233191",
       "package": "jupyterlab",
       "severity": "medium",
-      "title": "Incorrect Behavior Order: Validate Before Canonicalize",
+      "title": "Incorrect Authorization",
       "url": "",
       "version": "4.6.0"
     },
     {
       "fixedIn": [
-        "4.5.10",
-        "4.6.2"
+        "4.6.7"
       ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-18233306",
-      "package": "jupyterlab",
-      "severity": "high",
-      "title": "Improper Encoding or Escaping of Output",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [
-        "4.6.7",
-        "4.7.0rc0"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-24632944",
-      "package": "jupyterlab",
-      "severity": "high",
-      "title": "Reliance on Untrusted Inputs in a Security Decision",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [
-        "4.6.7",
-        "4.7.0rc0"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-24632952",
-      "package": "jupyterlab",
-      "severity": "high",
-      "title": "Cross-site Scripting (XSS)",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [
-        "4.6.7",
-        "4.7.0rc0"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-24632958",
-      "package": "jupyterlab",
-      "severity": "high",
-      "title": "Cross-site Scripting (XSS)",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [
-        "4.6.7",
-        "4.7.0rc0"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-24632962",
+      "id": "SNYK-PYTHON-JUPYTERLAB-24632946",
       "package": "jupyterlab",
       "severity": "medium",
-      "title": "Regular Expression Denial of Service (ReDoS)",
+      "title": "Product UI does not Warn User of Unsafe Actions",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
+        "4.6.7",
+        "4.7.0rc0"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-24632950",
+      "package": "jupyterlab",
+      "severity": "high",
+      "title": "Relative Path Traversal",
       "url": "",
       "version": "4.6.0"
     },
@@ -283,6 +286,15 @@
     },
     {
       "fixedIn": [],
+      "id": "SNYK-PYTHON-HTTPX-23352778",
+      "package": "httpx",
+      "severity": "high",
+      "title": "Data Amplification",
+      "url": "",
+      "version": "0.29.0"
+    },
+    {
+      "fixedIn": [],
       "id": "SNYK-PYTHON-HTTPX-23352826",
       "package": "httpx",
       "severity": "medium",
@@ -292,30 +304,18 @@
     },
     {
       "fixedIn": [
-        "4.5.11",
-        "4.6.4"
+        "4.5.10",
+        "4.6.2"
       ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-20335547",
+      "id": "SNYK-PYTHON-JUPYTERLAB-18233217",
       "package": "jupyterlab",
       "severity": "medium",
-      "title": "Arbitrary Argument Injection",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [
-        "4.6.7",
-        "4.7.0rc0"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-24632920",
-      "package": "jupyterlab",
-      "severity": "high",
-      "title": "Use of Incorrectly-Resolved Name or Reference",
+      "title": "Incorrect Behavior Order: Validate Before Canonicalize",
       "url": "",
       "version": "4.6.0"
     }
   ],
   "package": "jupyterlab",
-  "scannedAt": "2026-12-22",
+  "scannedAt": "2026-12-23",
   "version": "4.6.0"
 }
