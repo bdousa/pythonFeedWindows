@@ -3,90 +3,18 @@
     "critical": 0,
     "high": 14,
     "low": 2,
-    "medium": 11
+    "medium": 10
   },
   "findings": [
     {
       "fixedIn": [
-        "4.5.10",
-        "4.6.2"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-18233306",
-      "package": "jupyterlab",
-      "severity": "high",
-      "title": "Improper Encoding or Escaping of Output",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [
-        "4.5.11",
-        "4.6.4"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-20335547",
-      "package": "jupyterlab",
-      "severity": "medium",
-      "title": "Arbitrary Argument Injection",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [
-        "4.5.11",
-        "4.6.4"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-20883327",
-      "package": "jupyterlab",
-      "severity": "low",
-      "title": "Time-of-check Time-of-use (TOCTOU) Race Condition",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [
         "4.6.7",
         "4.7.0rc0"
       ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-24632939",
+      "id": "SNYK-PYTHON-JUPYTERLAB-24632920",
       "package": "jupyterlab",
       "severity": "high",
-      "title": "Cross-site Scripting (XSS)",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [
-        "4.6.7",
-        "4.7.0rc0"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-24632948",
-      "package": "jupyterlab",
-      "severity": "medium",
-      "title": "Incorrect Regular Expression",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [
-        "4.5.10",
-        "4.6.2"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-18233202",
-      "package": "jupyterlab",
-      "severity": "high",
-      "title": "Cross-site Scripting (XSS)",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [
-        "4.5.10",
-        "4.6.2"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-18233207",
-      "package": "jupyterlab",
-      "severity": "low",
-      "title": "Not Failing Securely ('Failing Open')",
+      "title": "Use of Incorrectly-Resolved Name or Reference",
       "url": "",
       "version": "4.6.0"
     },
@@ -107,22 +35,10 @@
         "4.6.7",
         "4.7.0rc0"
       ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-24632955",
+      "id": "SNYK-PYTHON-JUPYTERLAB-24632948",
       "package": "jupyterlab",
-      "severity": "high",
-      "title": "Product UI does not Warn User of Unsafe Actions",
-      "url": "",
-      "version": "4.6.0"
-    },
-    {
-      "fixedIn": [
-        "4.6.7",
-        "4.7.0rc0"
-      ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-24632958",
-      "package": "jupyterlab",
-      "severity": "high",
-      "title": "Cross-site Scripting (XSS)",
+      "severity": "medium",
+      "title": "Incorrect Regular Expression",
       "url": "",
       "version": "4.6.0"
     },
@@ -152,10 +68,34 @@
     },
     {
       "fixedIn": [
-        "4.6.7",
-        "4.7.0b3"
+        "4.5.10",
+        "4.6.2"
       ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-24636247",
+      "id": "SNYK-PYTHON-JUPYTERLAB-18233207",
+      "package": "jupyterlab",
+      "severity": "low",
+      "title": "Not Failing Securely ('Failing Open')",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
+        "4.5.10",
+        "4.6.2"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-18233306",
+      "package": "jupyterlab",
+      "severity": "high",
+      "title": "Improper Encoding or Escaping of Output",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
+        "4.6.7",
+        "4.7.0rc0"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-24632939",
       "package": "jupyterlab",
       "severity": "high",
       "title": "Cross-site Scripting (XSS)",
@@ -176,13 +116,12 @@
     },
     {
       "fixedIn": [
-        "4.6.7",
-        "4.7.0rc0"
+        "4.6.7"
       ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-24632920",
+      "id": "SNYK-PYTHON-JUPYTERLAB-24632946",
       "package": "jupyterlab",
-      "severity": "high",
-      "title": "Use of Incorrectly-Resolved Name or Reference",
+      "severity": "medium",
+      "title": "Product UI does not Warn User of Unsafe Actions",
       "url": "",
       "version": "4.6.0"
     },
@@ -203,10 +142,10 @@
         "4.6.7",
         "4.7.0rc0"
       ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-24632965",
+      "id": "SNYK-PYTHON-JUPYTERLAB-24632958",
       "package": "jupyterlab",
       "severity": "high",
-      "title": "Relative Path Traversal",
+      "title": "Cross-site Scripting (XSS)",
       "url": "",
       "version": "4.6.0"
     },
@@ -215,21 +154,12 @@
         "4.6.7",
         "4.7.0rc0"
       ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-24636222",
+      "id": "SNYK-PYTHON-JUPYTERLAB-24632965",
       "package": "jupyterlab",
       "severity": "high",
-      "title": "Cross-site Scripting (XSS)",
+      "title": "Relative Path Traversal",
       "url": "",
       "version": "4.6.0"
-    },
-    {
-      "fixedIn": [],
-      "id": "snyk:lic:pip:certifi:MPL-2.0",
-      "package": "certifi",
-      "severity": "medium",
-      "title": "MPL-2.0 license",
-      "url": "",
-      "version": "2026.11.20"
     },
     {
       "fixedIn": [
@@ -245,12 +175,13 @@
     },
     {
       "fixedIn": [
-        "4.6.7"
+        "4.5.11",
+        "4.6.4"
       ],
-      "id": "SNYK-PYTHON-JUPYTERLAB-24632946",
+      "id": "SNYK-PYTHON-JUPYTERLAB-20335547",
       "package": "jupyterlab",
       "severity": "medium",
-      "title": "Product UI does not Warn User of Unsafe Actions",
+      "title": "Arbitrary Argument Injection",
       "url": "",
       "version": "4.6.0"
     },
@@ -265,24 +196,6 @@
       "title": "Relative Path Traversal",
       "url": "",
       "version": "4.6.0"
-    },
-    {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-NBCONVERT-17707798",
-      "package": "nbconvert",
-      "severity": "medium",
-      "title": "Cross-site Scripting (XSS)",
-      "url": "",
-      "version": "7.18.0"
-    },
-    {
-      "fixedIn": [],
-      "id": "SNYK-PYTHON-PYYAML-23352466",
-      "package": "pyyaml",
-      "severity": "medium",
-      "title": "Inefficient Algorithmic Complexity",
-      "url": "",
-      "version": "6.0.5"
     },
     {
       "fixedIn": [],
@@ -313,9 +226,87 @@
       "title": "Incorrect Behavior Order: Validate Before Canonicalize",
       "url": "",
       "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
+        "4.6.7",
+        "4.7.0rc0"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-24632955",
+      "package": "jupyterlab",
+      "severity": "high",
+      "title": "Product UI does not Warn User of Unsafe Actions",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
+        "4.6.7",
+        "4.7.0rc0"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-24636222",
+      "package": "jupyterlab",
+      "severity": "high",
+      "title": "Cross-site Scripting (XSS)",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
+        "4.6.7",
+        "4.7.0b3"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-24636247",
+      "package": "jupyterlab",
+      "severity": "high",
+      "title": "Cross-site Scripting (XSS)",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [],
+      "id": "SNYK-PYTHON-NBCONVERT-17707798",
+      "package": "nbconvert",
+      "severity": "medium",
+      "title": "Cross-site Scripting (XSS)",
+      "url": "",
+      "version": "7.18.0"
+    },
+    {
+      "fixedIn": [],
+      "id": "snyk:lic:pip:certifi:MPL-2.0",
+      "package": "certifi",
+      "severity": "medium",
+      "title": "MPL-2.0 license",
+      "url": "",
+      "version": "2026.11.20"
+    },
+    {
+      "fixedIn": [
+        "4.5.10",
+        "4.6.2"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-18233202",
+      "package": "jupyterlab",
+      "severity": "high",
+      "title": "Cross-site Scripting (XSS)",
+      "url": "",
+      "version": "4.6.0"
+    },
+    {
+      "fixedIn": [
+        "4.5.11",
+        "4.6.4"
+      ],
+      "id": "SNYK-PYTHON-JUPYTERLAB-20883327",
+      "package": "jupyterlab",
+      "severity": "low",
+      "title": "Time-of-check Time-of-use (TOCTOU) Race Condition",
+      "url": "",
+      "version": "4.6.0"
     }
   ],
   "package": "jupyterlab",
-  "scannedAt": "2026-12-23",
+  "scannedAt": "2026-12-24",
   "version": "4.6.0"
 }

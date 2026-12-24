@@ -7,7 +7,9 @@
   },
   "findings": [
     {
-      "fixedIn": [],
+      "fixedIn": [
+        "6.0.5"
+      ],
       "id": "SNYK-PYTHON-PYYAML-23352466",
       "package": "pyyaml",
       "severity": "medium",
@@ -17,6 +19,6 @@
     }
   ],
   "package": "pyyaml",
-  "scannedAt": "2026-12-23",
+  "scannedAt": "2026-12-24",
   "version": "6.0.3"
 }

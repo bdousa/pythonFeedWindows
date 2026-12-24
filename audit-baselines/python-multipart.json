@@ -8,6 +8,17 @@
   "findings": [
     {
       "fixedIn": [
+        "0.0.35"
+      ],
+      "id": "SNYK-PYTHON-PYTHONMULTIPART-24529041",
+      "package": "python-multipart",
+      "severity": "medium",
+      "title": "Interpretation Conflict",
+      "url": "",
+      "version": "0.0.32"
+    },
+    {
+      "fixedIn": [
         "0.0.36"
       ],
       "id": "SNYK-PYTHON-PYTHONMULTIPART-24526747",
@@ -27,20 +38,9 @@
       "title": "Allocation of Resources Without Limits or Throttling",
       "url": "",
       "version": "0.0.32"
-    },
-    {
-      "fixedIn": [
-        "0.0.35"
-      ],
-      "id": "SNYK-PYTHON-PYTHONMULTIPART-24529041",
-      "package": "python-multipart",
-      "severity": "medium",
-      "title": "Interpretation Conflict",
-      "url": "",
-      "version": "0.0.32"
     }
   ],
   "package": "python-multipart",
-  "scannedAt": "2026-12-23",
+  "scannedAt": "2026-12-24",
   "version": "0.0.32"
 }
