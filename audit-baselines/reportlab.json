@@ -7,6 +7,17 @@
   },
   "findings": [
     {
+      "fixedIn": [
+        "5.1.1"
+      ],
+      "id": "SNYK-PYTHON-REPORTLAB-24652761",
+      "package": "reportlab",
+      "severity": "high",
+      "title": "Incomplete List of Disallowed Inputs",
+      "url": "",
+      "version": "4.5.1"
+    },
+    {
       "fixedIn": [],
       "id": "SNYK-PYTHON-PILLOW-23049969",
       "package": "pillow",
@@ -36,20 +47,9 @@
       "title": "Inadequate Encryption Strength",
       "url": "",
       "version": "4.5.1"
-    },
-    {
-      "fixedIn": [
-        "5.1.1"
-      ],
-      "id": "SNYK-PYTHON-REPORTLAB-24652761",
-      "package": "reportlab",
-      "severity": "high",
-      "title": "Incomplete List of Disallowed Inputs",
-      "url": "",
-      "version": "4.5.1"
     }
   ],
   "package": "reportlab",
-  "scannedAt": "2026-12-24",
+  "scannedAt": "2026-12-25",
   "version": "4.5.1"
 }
