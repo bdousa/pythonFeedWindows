@@ -10,17 +10,6 @@
       "fixedIn": [
         "0.13.4"
       ],
-      "id": "SNYK-PYTHON-UV-21460703",
-      "package": "uv",
-      "severity": "critical",
-      "title": "Improper Certificate Validation",
-      "url": "",
-      "version": "0.11.20"
-    },
-    {
-      "fixedIn": [
-        "0.13.4"
-      ],
       "id": "SNYK-PYTHON-UV-24169317",
       "package": "uv",
       "severity": "critical",
@@ -38,9 +27,20 @@
       "title": "Improper Validation of Integrity Check Value",
       "url": "",
       "version": "0.11.20"
+    },
+    {
+      "fixedIn": [
+        "0.13.4"
+      ],
+      "id": "SNYK-PYTHON-UV-21460703",
+      "package": "uv",
+      "severity": "critical",
+      "title": "Improper Certificate Validation",
+      "url": "",
+      "version": "0.11.20"
     }
   ],
   "package": "uv",
-  "scannedAt": "2026-12-28",
+  "scannedAt": "2026-12-29",
   "version": "0.11.20"
 }
