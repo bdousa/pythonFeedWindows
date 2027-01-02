@@ -7,26 +7,6 @@
   },
   "findings": [
     {
-      "fixedIn": [
-        "1.2.14"
-      ],
-      "id": "SNYK-PYTHON-LANGGRAPH-21816463",
-      "package": "langgraph",
-      "severity": "medium",
-      "title": "Directory Traversal",
-      "url": "",
-      "version": "1.2.6"
-    },
-    {
-      "fixedIn": [],
-      "id": "snyk:lic:pip:certifi:MPL-2.0",
-      "package": "certifi",
-      "severity": "medium",
-      "title": "MPL-2.0 license",
-      "url": "",
-      "version": "2026.11.20"
-    },
-    {
       "fixedIn": [],
       "id": "SNYK-PYTHON-HTTPX-23352778",
       "package": "httpx",
@@ -52,9 +32,29 @@
       "title": "Authorization Bypass Through User-Controlled Key",
       "url": "",
       "version": "1.2.6"
+    },
+    {
+      "fixedIn": [
+        "1.2.14"
+      ],
+      "id": "SNYK-PYTHON-LANGGRAPH-21816463",
+      "package": "langgraph",
+      "severity": "medium",
+      "title": "Directory Traversal",
+      "url": "",
+      "version": "1.2.6"
+    },
+    {
+      "fixedIn": [],
+      "id": "snyk:lic:pip:certifi:MPL-2.0",
+      "package": "certifi",
+      "severity": "medium",
+      "title": "MPL-2.0 license",
+      "url": "",
+      "version": "2026.11.20"
     }
   ],
   "package": "langgraph",
-  "scannedAt": "2027-01-01",
+  "scannedAt": "2027-01-02",
   "version": "1.2.6"
 }

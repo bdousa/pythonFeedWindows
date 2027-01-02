@@ -10,10 +10,10 @@
       "fixedIn": [
         "2.14.0"
       ],
-      "id": "SNYK-PYTHON-PYJWT-20245196",
+      "id": "SNYK-PYTHON-PYJWT-20246764",
       "package": "pyjwt",
       "severity": "medium",
-      "title": "Allocation of Resources Without Limits or Throttling",
+      "title": "Uncontrolled Recursion",
       "url": "",
       "version": "2.13.0"
     },
@@ -21,10 +21,65 @@
       "fixedIn": [
         "2.14.0"
       ],
-      "id": "SNYK-PYTHON-PYJWT-20247706",
+      "id": "SNYK-PYTHON-PYJWT-20247305",
+      "package": "pyjwt",
+      "severity": "critical",
+      "title": "Improper Verification of Cryptographic Signature",
+      "url": "",
+      "version": "2.13.0"
+    },
+    {
+      "fixedIn": [
+        "2.14.0"
+      ],
+      "id": "SNYK-PYTHON-PYJWT-20250948",
+      "package": "pyjwt",
+      "severity": "critical",
+      "title": "Improper Verification of Cryptographic Signature",
+      "url": "",
+      "version": "2.13.0"
+    },
+    {
+      "fixedIn": [
+        "2.14.0"
+      ],
+      "id": "SNYK-PYTHON-PYJWT-20250955",
       "package": "pyjwt",
       "severity": "medium",
-      "title": "Incorrect Behavior Order: Validate Before Canonicalize",
+      "title": "Regular Expression Denial of Service (ReDoS)",
+      "url": "",
+      "version": "2.13.0"
+    },
+    {
+      "fixedIn": [
+        "2.15.0"
+      ],
+      "id": "SNYK-PYTHON-PYJWT-20246066",
+      "package": "pyjwt",
+      "severity": "medium",
+      "title": "Uncaught Exception",
+      "url": "",
+      "version": "2.13.0"
+    },
+    {
+      "fixedIn": [
+        "2.14.0"
+      ],
+      "id": "SNYK-PYTHON-PYJWT-20248628",
+      "package": "pyjwt",
+      "severity": "high",
+      "title": "Improper Handling of Exceptional Conditions",
+      "url": "",
+      "version": "2.13.0"
+    },
+    {
+      "fixedIn": [
+        "2.14.0"
+      ],
+      "id": "SNYK-PYTHON-PYJWT-20250951",
+      "package": "pyjwt",
+      "severity": "critical",
+      "title": "Open Redirect",
       "url": "",
       "version": "2.13.0"
     },
@@ -43,7 +98,18 @@
       "fixedIn": [
         "2.14.0"
       ],
-      "id": "SNYK-PYTHON-PYJWT-20245619",
+      "id": "SNYK-PYTHON-PYJWT-20247706",
+      "package": "pyjwt",
+      "severity": "medium",
+      "title": "Incorrect Behavior Order: Validate Before Canonicalize",
+      "url": "",
+      "version": "2.13.0"
+    },
+    {
+      "fixedIn": [
+        "2.14.0"
+      ],
+      "id": "SNYK-PYTHON-PYJWT-20249112",
       "package": "pyjwt",
       "severity": "critical",
       "title": "Improper Verification of Cryptographic Signature",
@@ -52,12 +118,23 @@
     },
     {
       "fixedIn": [
-        "2.15.0"
+        "2.14.0"
       ],
-      "id": "SNYK-PYTHON-PYJWT-20246066",
+      "id": "SNYK-PYTHON-PYJWT-20341561",
       "package": "pyjwt",
-      "severity": "medium",
-      "title": "Uncaught Exception",
+      "severity": "high",
+      "title": "Modification of Assumed-Immutable Data (MAID)",
+      "url": "",
+      "version": "2.13.0"
+    },
+    {
+      "fixedIn": [
+        "2.14.0"
+      ],
+      "id": "SNYK-PYTHON-PYJWT-20245619",
+      "package": "pyjwt",
+      "severity": "critical",
+      "title": "Improper Verification of Cryptographic Signature",
       "url": "",
       "version": "2.13.0"
     },
@@ -87,92 +164,15 @@
       "fixedIn": [
         "2.14.0"
       ],
-      "id": "SNYK-PYTHON-PYJWT-20247305",
-      "package": "pyjwt",
-      "severity": "critical",
-      "title": "Improper Verification of Cryptographic Signature",
-      "url": "",
-      "version": "2.13.0"
-    },
-    {
-      "fixedIn": [
-        "2.14.0"
-      ],
-      "id": "SNYK-PYTHON-PYJWT-20249112",
-      "package": "pyjwt",
-      "severity": "critical",
-      "title": "Improper Verification of Cryptographic Signature",
-      "url": "",
-      "version": "2.13.0"
-    },
-    {
-      "fixedIn": [
-        "2.14.0"
-      ],
-      "id": "SNYK-PYTHON-PYJWT-20250951",
-      "package": "pyjwt",
-      "severity": "critical",
-      "title": "Open Redirect",
-      "url": "",
-      "version": "2.13.0"
-    },
-    {
-      "fixedIn": [
-        "2.14.0"
-      ],
-      "id": "SNYK-PYTHON-PYJWT-20341561",
-      "package": "pyjwt",
-      "severity": "high",
-      "title": "Modification of Assumed-Immutable Data (MAID)",
-      "url": "",
-      "version": "2.13.0"
-    },
-    {
-      "fixedIn": [
-        "2.14.0"
-      ],
-      "id": "SNYK-PYTHON-PYJWT-20246764",
+      "id": "SNYK-PYTHON-PYJWT-20245196",
       "package": "pyjwt",
       "severity": "medium",
-      "title": "Uncontrolled Recursion",
-      "url": "",
-      "version": "2.13.0"
-    },
-    {
-      "fixedIn": [
-        "2.14.0"
-      ],
-      "id": "SNYK-PYTHON-PYJWT-20248628",
-      "package": "pyjwt",
-      "severity": "high",
-      "title": "Improper Handling of Exceptional Conditions",
-      "url": "",
-      "version": "2.13.0"
-    },
-    {
-      "fixedIn": [
-        "2.14.0"
-      ],
-      "id": "SNYK-PYTHON-PYJWT-20250948",
-      "package": "pyjwt",
-      "severity": "critical",
-      "title": "Improper Verification of Cryptographic Signature",
-      "url": "",
-      "version": "2.13.0"
-    },
-    {
-      "fixedIn": [
-        "2.14.0"
-      ],
-      "id": "SNYK-PYTHON-PYJWT-20250955",
-      "package": "pyjwt",
-      "severity": "medium",
-      "title": "Regular Expression Denial of Service (ReDoS)",
+      "title": "Allocation of Resources Without Limits or Throttling",
       "url": "",
       "version": "2.13.0"
     }
   ],
   "package": "pyjwt",
-  "scannedAt": "2027-01-01",
+  "scannedAt": "2027-01-02",
   "version": "2.13.0"
 }
